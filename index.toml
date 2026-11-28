@@ -1384,3 +1384,8 @@ hash = "55aa21562dbc2860fd466719908437a8bc22ad358a673fb3c119e4bcdf1616af"
 [[files]]
 file = "shaderpacks/superDuperVanilla.zip"
 hash = "c1cd481ac7ec81b6cb82f162b235509568f6f1ab9e416ccfedaee15e79e1a795"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "812e6c9aa640f394c0f9a26e02c66833d05f83978b2b4aaae34d8705d58183ae"
+preserve = true
