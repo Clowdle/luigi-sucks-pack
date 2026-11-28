@@ -1,0 +1,4 @@
+#Config schema version. Used to detect when the migration warning screen should be shown.
+#Do not edit manually!
+#Range: 0 ~ 2147483647
+configSchemaVersion = 1
