@@ -1393,3 +1393,7 @@ hash = "cda675a661efe4de11d0292127b19f664dd08552b8b5cfcd65bef99f66ec9444"
 file = "mods/controlling.pw.toml"
 hash = "dba623e343319a1e38a2802af661d19446ab2bb74fbd05d18b92c66436d66549"
 metafile = true
+
+[[files]]
+file = "kubejs/client_scripts/pack_keybinds.js"
+hash = "463d11cc865337dccf032b90f2130ba4d88501f40faefa702f2863857bc3c900"
