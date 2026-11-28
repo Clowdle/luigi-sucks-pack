@@ -986,11 +986,6 @@ hash = "fbc8ba841f71597c15327ca1ed53c58489c1a55091a820260428070b2c79ac67"
 metafile = true
 
 [[files]]
-file = "mods/remove-reloading-screen.pw.toml"
-hash = "c40d42d5e981014c3ac4d8a708ca3d4bbff08aad94236b8bbe08517304b1ba02"
-metafile = true
-
-[[files]]
 file = "mods/repurposed-structures-neoforge-forge.pw.toml"
 hash = "5e97dfcf8d7577a0b5321930d5979ce8daf03371ab9f79eb14965f43b47c774d"
 metafile = true
