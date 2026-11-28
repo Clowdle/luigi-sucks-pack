@@ -821,11 +821,6 @@ hash = "a8717bae2b65940757ddd2725938d7350c5bd6f1cdf2624875862c28ef32e587"
 metafile = true
 
 [[files]]
-file = "mods/mouse-tweaks.pw.toml"
-hash = "ac7676e0472ed1482cb548173cba0410af59834662df413a2e8440499a3a5177"
-metafile = true
-
-[[files]]
 file = "mods/mythic-upgrades.pw.toml"
 hash = "a14f59b450fbfb61815e10499d026696126e011a8ca0ab94b573f8fcda94bc98"
 metafile = true
@@ -1388,11 +1383,6 @@ hash = "c1cd481ac7ec81b6cb82f162b235509568f6f1ab9e416ccfedaee15e79e1a795"
 [[files]]
 file = "config/kiwi-client.yaml"
 hash = "cda675a661efe4de11d0292127b19f664dd08552b8b5cfcd65bef99f66ec9444"
-
-[[files]]
-file = "mods/controlling.pw.toml"
-hash = "dc3092b8fb7933df506f9adf6463d11e7b729f90b15a891539e31345605e5c72"
-metafile = true
 
 [[files]]
 file = "kubejs/client_scripts/pack_keybinds.js"
