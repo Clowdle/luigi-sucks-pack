@@ -1388,7 +1388,6 @@ hash = "c1cd481ac7ec81b6cb82f162b235509568f6f1ab9e416ccfedaee15e79e1a795"
 [[files]]
 file = "config/kiwi-client.yaml"
 hash = "cda675a661efe4de11d0292127b19f664dd08552b8b5cfcd65bef99f66ec9444"
-preserve = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
