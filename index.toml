@@ -591,11 +591,6 @@ hash = "41595a9260a9b4bfb92bbd51b996b1e4dab2d5883b8e48858367674837b21e35"
 metafile = true
 
 [[files]]
-file = "mods/inventoryhud.pw.toml"
-hash = "22b6eea7fb1ed0319dab8e8653b400c61c2a34e80be661dd22c6bc373be470c7"
-metafile = true
-
-[[files]]
 file = "mods/iris-shaders.pw.toml"
 hash = "73f1ccfe88ebd5f2c8cab27787911e0700be8f5e6bf2c6bb0cdc683ec30aa6db"
 metafile = true
