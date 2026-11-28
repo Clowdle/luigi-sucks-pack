@@ -1,0 +1,12 @@
+name = "More Axolotl Variants Mod"
+filename = "mavm-neoforge-2.2.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zitu8weW/versions/iJa8espt/mavm-neoforge-2.2.0%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "4c6d1ca288a41fd79eb139daea962de699a83ca1"
+
+[update.modrinth]
+mod-id = "zitu8weW"
+version = "iJa8espt"

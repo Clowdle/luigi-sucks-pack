@@ -1,12 +1,12 @@
 name = "CraftTweaker"
-filename = "CraftTweaker-fabric-1.20.1-14.0.60.jar"
+filename = "CraftTweaker-neoforge-1.21.1-21.0.38.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Xg35A4rS/versions/gQ5hs0IZ/CraftTweaker-fabric-1.20.1-14.0.60.jar"
-hash-format = "sha512"
-hash = "35b400facf98136d76b2e0cdc8a1642d1615f90d69cb904f8a936bc1407633c1c318d123cfa3d9e2d93a7817578a9da75fa9b116f170b4c81b9e6bc5ecd45abe"
+url = "https://cdn.modrinth.com/data/Xg35A4rS/versions/BVOSHJwc/CraftTweaker-neoforge-1.21.1-21.0.38.jar"
+hash-format = "sha1"
+hash = "dba530a29e0dd26333c1a1a82ae33942483306df"
 
 [update.modrinth]
 mod-id = "Xg35A4rS"
-version = "gQ5hs0IZ"
+version = "BVOSHJwc"

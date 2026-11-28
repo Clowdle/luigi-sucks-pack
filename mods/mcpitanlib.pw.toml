@@ -1,0 +1,12 @@
+name = "MCPitanLib"
+filename = "mcpitanlib-4.0.9-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uNRoUnGT/versions/rA9WC5CE/mcpitanlib-4.0.9-1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "7cced6b68e654ada6a96f09d2f75caf7b7fcb19b"
+
+[update.modrinth]
+mod-id = "uNRoUnGT"
+version = "rA9WC5CE"

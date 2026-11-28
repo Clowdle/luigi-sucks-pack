@@ -1,12 +1,12 @@
 name = "Structure Layout Optimizer"
-filename = "structure_layout_optimizer-fabric-1.0.10.jar"
+filename = "structure_layout_optimizer-neoforge-1.0.13.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ayPU0OHc/versions/v4gfT0i9/structure_layout_optimizer-fabric-1.0.10.jar"
-hash-format = "sha512"
-hash = "1008dd5bfd113640f02ac658b7268fa701b651e708ca4570a4937efec6dcd746537fe8e841daaeda2a1bdb108e8fdefc07085d93b0b1cd26398042fd79b3a452"
+url = "https://cdn.modrinth.com/data/ayPU0OHc/versions/cn0D1llp/structure_layout_optimizer-neoforge-1.0.13.jar"
+hash-format = "sha1"
+hash = "f6c9a3393e9b833ca4671c093c38fccabcdaea0d"
 
 [update.modrinth]
 mod-id = "ayPU0OHc"
-version = "v4gfT0i9"
+version = "cn0D1llp"

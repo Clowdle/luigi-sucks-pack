@@ -1,12 +1,12 @@
 name = "Just Hammers"
-filename = "justhammers-fabric-20.1.5+mc1.20.1.jar"
+filename = "just-hammers-neoforge-21.1.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/edU0NbZZ/versions/B5VNswMi/justhammers-fabric-20.1.5%2Bmc1.20.1.jar"
-hash-format = "sha512"
-hash = "80598c246da71e388026f60888aa09aeeea3b7d1fc26bbcd88bc69d628824259cd969628e143609da71ca6fe6ca5ebd29bec78756fc5d849846ab79eaedd1fdb"
+url = "https://cdn.modrinth.com/data/edU0NbZZ/versions/SobtrAG5/just-hammers-neoforge-21.1.4.jar"
+hash-format = "sha1"
+hash = "9db9f80eeb27ab968b989f4b9b0f4ab88af6ec01"
 
 [update.modrinth]
 mod-id = "edU0NbZZ"
-version = "B5VNswMi"
+version = "SobtrAG5"

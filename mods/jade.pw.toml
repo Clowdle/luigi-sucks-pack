@@ -1,12 +1,12 @@
 name = "Jade 🔍"
-filename = "Jade-1.20-Fabric-11.13.3.jar"
+filename = "Jade-1.21.1-NeoForge-15.10.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/nvQzSEkH/versions/ahavHbAT/Jade-1.20-Fabric-11.13.3.jar"
-hash-format = "sha512"
-hash = "50d3917fa89fa382ab972ea4029eb4a5a0a9d74dde1d1e38ab5aa898b953dd0b7ee62565fbffb9b990829f95b298a6ac5ff34ecc8eecb35082cca1f7e15ffbeb"
+url = "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar"
+hash-format = "sha1"
+hash = "88ee316e68900080b017f60c12162e2731924cf8"
 
 [update.modrinth]
 mod-id = "nvQzSEkH"
-version = "ahavHbAT"
+version = "eYz2YBGT"

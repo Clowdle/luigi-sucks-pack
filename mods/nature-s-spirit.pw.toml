@@ -1,0 +1,12 @@
+name = "Nature's Spirit"
+filename = "natures_spirit-2.3.2-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WBvnqHfV/versions/EQReaqUo/natures_spirit-2.3.2-1.21.1.jar"
+hash-format = "sha1"
+hash = "df178fbd03d204a69f355f9b613dd4f18639ec78"
+
+[update.modrinth]
+mod-id = "WBvnqHfV"
+version = "EQReaqUo"

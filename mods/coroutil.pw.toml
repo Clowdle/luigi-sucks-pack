@@ -1,12 +1,12 @@
 name = "CoroUtil"
-filename = "coroutil-fabric-1.20.1-1.3.7.jar"
+filename = "coroutil-neoforge-1.21.0-1.3.8.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/rLLJ1OZM/versions/7tRnsYkP/coroutil-fabric-1.20.1-1.3.7.jar"
-hash-format = "sha512"
-hash = "4a03363dd9cfd517eb04bea77779c88e74f12c1dacadc726869cb9b595348d615e50041893ad72155f7ac2c359219604710d6157dec95a46fe0e598ef5642035"
+url = "https://cdn.modrinth.com/data/rLLJ1OZM/versions/H2YXCYUY/coroutil-neoforge-1.21.0-1.3.8.jar"
+hash-format = "sha1"
+hash = "b044c51d00d60b5645a0c0890812935cd933555f"
 
 [update.modrinth]
 mod-id = "rLLJ1OZM"
-version = "7tRnsYkP"
+version = "H2YXCYUY"

@@ -1,12 +1,12 @@
 name = "TerraBlender"
-filename = "TerraBlender-fabric-1.20.1-3.0.1.10.jar"
+filename = "TerraBlender-neoforge-1.21.1-4.1.0.8.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/kkmrDlKT/versions/J1S3aA8i/TerraBlender-fabric-1.20.1-3.0.1.10.jar"
-hash-format = "sha512"
-hash = "a2d5edbe9df43185e9c83ab426cbcda4b1d0537d9ede8be630d6d650e04d5decf574ef59cbc163913255b57784fa906d26557471fc698e0f27ceee2a1ec41ed9"
+url = "https://cdn.modrinth.com/data/kkmrDlKT/versions/6e8GCrLb/TerraBlender-neoforge-1.21.1-4.1.0.8.jar"
+hash-format = "sha1"
+hash = "744394d979b422be560babf9df7a6800ede9ac5b"
 
 [update.modrinth]
 mod-id = "kkmrDlKT"
-version = "J1S3aA8i"
+version = "6e8GCrLb"

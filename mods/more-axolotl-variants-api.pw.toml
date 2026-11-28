@@ -1,0 +1,12 @@
+name = "More Axolotl Variants API"
+filename = "mavapi-neoforge-2.4.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/t4Ybtys2/versions/hsAPY9KG/mavapi-neoforge-2.4.0%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "5d8030bc060f9c2ca0aa8f7acd672af18e305e71"
+
+[update.modrinth]
+mod-id = "t4Ybtys2"
+version = "hsAPY9KG"

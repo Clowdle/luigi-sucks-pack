@@ -1,0 +1,12 @@
+name = "Show Me Your Skin! (Neoforge Port)"
+filename = "show-me-your-skin-neoforge-2.1.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FRvrbdJT/versions/vpIJdc0v/show-me-your-skin-neoforge-2.1.0%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "1e39cee76073b3169c9ecb18932b04cd8734a241"
+
+[update.modrinth]
+mod-id = "FRvrbdJT"
+version = "vpIJdc0v"

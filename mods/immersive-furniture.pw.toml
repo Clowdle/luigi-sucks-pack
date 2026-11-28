@@ -1,12 +1,12 @@
 name = "Immersive Furniture"
-filename = "immersive_furniture-fabric-0.3.3+1.20.1.jar"
+filename = "immersive_furniture-neoforge-0.5.0+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/SvN6UGeF/versions/m9mxTFIS/immersive_furniture-fabric-0.3.3%2B1.20.1.jar"
-hash-format = "sha512"
-hash = "7a15345311c29098b2724761958ef494cd21277baf854d0a5df77c4c42419dfc0ed5426d696db8236d8973646e52aeb65f21fd371b141d3d6816adc96b3f877f"
+url = "https://cdn.modrinth.com/data/SvN6UGeF/versions/iPF8j9Wj/immersive_furniture-neoforge-0.5.0%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "c9daf4c065d53bd3555e82297b84cd415c6d7456"
 
 [update.modrinth]
 mod-id = "SvN6UGeF"
-version = "m9mxTFIS"
+version = "iPF8j9Wj"

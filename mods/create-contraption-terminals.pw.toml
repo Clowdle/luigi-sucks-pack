@@ -1,12 +1,12 @@
 name = "Create Contraption Terminals"
-filename = "createcontraptionterminals-fabric-1.20-1.2.0.jar"
+filename = "createcontraptionterminals-1.21-1.4.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/gOPAFzp0/versions/WIS6BQn2/createcontraptionterminals-fabric-1.20-1.2.0.jar"
-hash-format = "sha512"
-hash = "02dbd91278304825a300526e3dadec84988de60d8e221079faf259de0a43ee54a0fbcbebff2703985decb7f741720846e59a148bf92c9f30396772caff187c2a"
+url = "https://cdn.modrinth.com/data/gOPAFzp0/versions/gBvq8zOa/createcontraptionterminals-1.21-1.4.0.jar"
+hash-format = "sha1"
+hash = "ede963781ca5bf49c5117031087b8085043c7ab3"
 
 [update.modrinth]
 mod-id = "gOPAFzp0"
-version = "WIS6BQn2"
+version = "gBvq8zOa"

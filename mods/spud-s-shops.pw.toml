@@ -1,0 +1,12 @@
+name = "Spud's shops"
+filename = "spudaciousshops-1.10.3-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sHFbDnFN/versions/e6t9dR2G/spudaciousshops-1.10.3-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "3390cb6935cc8d0ba642f226cbad454eb8647f0a"
+
+[update.modrinth]
+mod-id = "sHFbDnFN"
+version = "e6t9dR2G"

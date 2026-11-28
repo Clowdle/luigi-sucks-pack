@@ -1,12 +1,12 @@
 name = "Tooltip Overhaul"
-filename = "tooltipoverhaul-fabric-1.20.1-2.0.6.jar"
+filename = "tooltipoverhaul-neoforge-1.21.1-2.1.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/vRFcG5n6/versions/o2aPzwYp/tooltipoverhaul-fabric-1.20.1-2.0.6.jar"
-hash-format = "sha512"
-hash = "ae2743d72c3619f4d0fa635be7f7a31f48e44c5c0e83c04b065ac01877d419c0c68dd1a883c0510812ad728c1306218d55e3e4fe04d20432a3cea15802d28948"
+url = "https://cdn.modrinth.com/data/vRFcG5n6/versions/6rCzIIDA/tooltipoverhaul-neoforge-1.21.1-2.1.1.jar"
+hash-format = "sha1"
+hash = "29b896a2f554a40fda758be0d660ab6d984df45d"
 
 [update.modrinth]
 mod-id = "vRFcG5n6"
-version = "o2aPzwYp"
+version = "6rCzIIDA"

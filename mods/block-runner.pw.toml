@@ -1,12 +1,12 @@
 name = "Block Runner"
-filename = "BlockRunner-v8.0.4-1.20.1-Fabric.jar"
+filename = "BlockRunner-v21.1.2-1.21.1-NeoForge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/1VSGxqkt/versions/Bs0gyy0J/BlockRunner-v8.0.4-1.20.1-Fabric.jar"
-hash-format = "sha512"
-hash = "e15276c0bbf2a76bccd9fcd36d61102d3ea4c05450522a94610b4c0dc56c9605e92b3edeb51daf39d935cfa2da974b9eb2e88a3068a919767b6db86f0ec35ff7"
+url = "https://cdn.modrinth.com/data/1VSGxqkt/versions/Cb7KF5iF/BlockRunner-v21.1.2-1.21.1-NeoForge.jar"
+hash-format = "sha1"
+hash = "ca0bef3916a20315f2444b4deeb976e5c7ae041d"
 
 [update.modrinth]
 mod-id = "1VSGxqkt"
-version = "Bs0gyy0J"
+version = "Cb7KF5iF"

@@ -1,12 +1,12 @@
 name = "SmartBrainLib"
-filename = "SmartBrainLib-fabric-1.20.1-1.15.jar"
+filename = "SmartBrainLib-neoforge-1.21.1-1.16.11.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/PuyPazRT/versions/ft0ElRBl/SmartBrainLib-fabric-1.20.1-1.15.jar"
-hash-format = "sha512"
-hash = "3f009c5b75980ffcb155bad9a95a9dbdbc3bbd282760c00dd2d7115a88dbb61eb9083ee2fe5b29b348058f7216846079e73ccaa1ff5a6904e762aa3bdfacc736"
+url = "https://cdn.modrinth.com/data/PuyPazRT/versions/O5EpeqI3/SmartBrainLib-neoforge-1.21.1-1.16.11.jar"
+hash-format = "sha1"
+hash = "0310135a01eeceefbc7f1ab017498a65f3ad6836"
 
 [update.modrinth]
 mod-id = "PuyPazRT"
-version = "ft0ElRBl"
+version = "O5EpeqI3"

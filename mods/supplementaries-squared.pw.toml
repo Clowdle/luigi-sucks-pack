@@ -1,12 +1,12 @@
 name = "Supplementaries Squared"
-filename = "suppsquared-1.20-1.1.29.jar"
+filename = "suppsquared-neoforge-1.21-1.2.18.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/dCCkNFwE/versions/hGBKgPSc/suppsquared-1.20-1.1.29.jar"
-hash-format = "sha512"
-hash = "8d80656d0cfa090f8c818997e59624a471e9a3c51372ff677204b7fb8f8e57930ddad3bdd320685504ef890b4c45b8b4b9b860e8f44e4b8a15317078bcbce83b"
+url = "https://cdn.modrinth.com/data/dCCkNFwE/versions/1uYFhgHN/suppsquared-neoforge-1.21-1.2.18.jar"
+hash-format = "sha1"
+hash = "f93ecd5d8dbbb86f9e80a887dafa75ded4fade9c"
 
 [update.modrinth]
 mod-id = "dCCkNFwE"
-version = "hGBKgPSc"
+version = "1uYFhgHN"

@@ -1,12 +1,12 @@
 name = "Crash Assistant"
-filename = "CrashAssistant-fabric-1.19-1.20.1-1.11.12.jar"
+filename = "CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/ix1qq8Ux/versions/lUVoOA8s/CrashAssistant-fabric-1.19-1.20.1-1.11.12.jar"
-hash-format = "sha512"
-hash = "e63b98f361f39a35a4eeffb87180d1c0c374f2c2b81d15c85d80f751eed7a076d6e2d64577218d1c1be099630b226350bfa4ba03d521473e6a8f084e196b6d13"
+url = "https://cdn.modrinth.com/data/ix1qq8Ux/versions/18SR4EJw/CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar"
+hash-format = "sha1"
+hash = "ec9e35065ce3a49ecec6bd6ff7fec6992476f7bb"
 
 [update.modrinth]
 mod-id = "ix1qq8Ux"
-version = "lUVoOA8s"
+version = "18SR4EJw"

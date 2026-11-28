@@ -1,0 +1,12 @@
+name = "Typewriter Day Counter"
+filename = "vr_typewriter_daycounter_v1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/j6YEKDZd/versions/aGfAC8xt/vr_typewriter_daycounter_v1.2.jar"
+hash-format = "sha1"
+hash = "25bbcacf32aca6a3049b6e9434e14b723003d0d4"
+
+[update.modrinth]
+mod-id = "j6YEKDZd"
+version = "aGfAC8xt"

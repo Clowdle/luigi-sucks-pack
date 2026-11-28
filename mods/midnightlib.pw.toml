@@ -1,12 +1,12 @@
 name = "MidnightLib"
-filename = "midnightlib-fabric-1.9.3+1.20.1.jar"
+filename = "midnightlib-neoforge-1.10.0+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/codAaoxh/versions/rXX4FCV8/midnightlib-fabric-1.9.3%2B1.20.1.jar"
-hash-format = "sha512"
-hash = "a35f2fb5f186622c437afbff5887a67191453926f187455216302647a9b2699c8e3fc1c9152deda1dd02f212a7986f50daf6fe3fe53e5d57baaab3b468e11f05"
+url = "https://cdn.modrinth.com/data/codAaoxh/versions/vcVnfiCM/midnightlib-neoforge-1.10.0%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "540612caebec8a02a8774488e03982488b6bbba9"
 
 [update.modrinth]
 mod-id = "codAaoxh"
-version = "rXX4FCV8"
+version = "vcVnfiCM"

@@ -1,12 +1,12 @@
 name = "Gliders"
-filename = "gliders-fabric-1.2.0.jar"
+filename = "gliders-1.21.1-neoforge-1.1.8.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/XiC6HzoU/versions/ELhbZNsE/gliders-fabric-1.2.0.jar"
-hash-format = "sha512"
-hash = "c5f288cbe89d175f49f6a0f37a2ae2bf412c2e2bd502cdc6df952f4bd8fd8c904cd222014e7480f4f9117a6cd3487a07139b3ce392ac35ba2648a2f335e04489"
+url = "https://cdn.modrinth.com/data/XiC6HzoU/versions/XMduptKZ/gliders-1.21.1-neoforge-1.1.8.jar"
+hash-format = "sha1"
+hash = "f68e8fa4fb1a126cfb660df32fb009b2cc900c6b"
 
 [update.modrinth]
 mod-id = "XiC6HzoU"
-version = "ELhbZNsE"
+version = "XMduptKZ"

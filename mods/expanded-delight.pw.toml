@@ -1,12 +1,12 @@
 name = "Expanded Delight"
-filename = "expandeddelight-0.3.2.jar"
+filename = "expandeddelight-0.1.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/e9V6wFcR/versions/4KEfJPHI/expandeddelight-0.3.2.jar"
-hash-format = "sha512"
-hash = "bee505d4f291f779ac62000476489d26eaa5d649f887223a2dc37ca03378e7b076cdfa5ba7c895d6866cabdea9a362a96a4e56f6d964243b892fde194a988b4b"
+url = "https://cdn.modrinth.com/data/e9V6wFcR/versions/RTRYPIJp/expandeddelight-0.1.4.jar"
+hash-format = "sha1"
+hash = "cf26fe18c3a9deec525fe0f0e7c2d3b9f4e9f484"
 
 [update.modrinth]
 mod-id = "e9V6wFcR"
-version = "4KEfJPHI"
+version = "RTRYPIJp"

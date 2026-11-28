@@ -1,12 +1,12 @@
 name = "Library Ferret"
-filename = "libraryferret-fabric-1.20.1-4.0.0.jar"
+filename = "libraryferret-neoforge-1.21.1-4.0.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/DOB2l4oJ/versions/edE8fBJQ/libraryferret-fabric-1.20.1-4.0.0.jar"
-hash-format = "sha512"
-hash = "4ef0630f10b9bc63bfbe4d128e304cbd7cf5e3df1ea232c6ef0e9f5e8ab7f1213f6d6450a9a09e7e854a92e68bf6601b2856021919abfcc09b55e08eb9c4c859"
+url = "https://cdn.modrinth.com/data/DOB2l4oJ/versions/AKcIMUil/libraryferret-neoforge-1.21.1-4.0.0.jar"
+hash-format = "sha1"
+hash = "9f750661168a599bdd7b2928e6588768d6105bfe"
 
 [update.modrinth]
 mod-id = "DOB2l4oJ"
-version = "edE8fBJQ"
+version = "AKcIMUil"
