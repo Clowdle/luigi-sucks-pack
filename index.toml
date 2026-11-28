@@ -466,6 +466,11 @@ hash = "51341eb86ca62db1bcd6f3c2f23e4923992e1dc302f85ea3d22c62e3b1cc3b31"
 metafile = true
 
 [[files]]
+file = "mods/feature-recycler.pw.toml"
+hash = "715f5dde719cc5c2d9bedcdd382a17a0f6c2fab5e3848eeaf6e733594d5c2c01"
+metafile = true
+
+[[files]]
 file = "mods/ferritecore.pw.toml"
 hash = "0e9c5117132864100daf66e806f1957d758eae042477c6a73d4c46d0ccbf4d33"
 metafile = true
