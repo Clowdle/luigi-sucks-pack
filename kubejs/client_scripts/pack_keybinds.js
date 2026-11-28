@@ -2,16 +2,16 @@
 // Applies each batch ONCE per player (tracked in kubejs/config/pack_keybinds.json),
 // so players can still rebind things afterwards in Controls.
 // To ship a new batch: add entries and bump BATCH.
-const BATCH = 1
+const BATCH = 2
 
 // key name (as in options.txt, without "key_") -> new key ('' = unbound)
 const KEYBINDS = {
   // B is only "Open Backpack"
   'key.sophisticatedbackpacks.open_backpack': 'key.keyboard.b',
-  'key.toms_storage.open_terminal': '',
+  'key.toms_storage.open_terminal': 'key.keyboard.comma',
   'key.mekanism.feet_mode': '',
   'key.immersive_aircraft.boost': 'key.keyboard.i',
-  'key.icys-better-horses.charge': 'key.keyboard.comma'
+  'key.icys-better-horses.charge': ''
 }
 
 const STATE_FILE = 'kubejs/config/pack_keybinds.json'
