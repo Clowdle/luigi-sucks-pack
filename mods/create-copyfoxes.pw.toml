@@ -1,0 +1,12 @@
+name = "Create: Copyfoxes"
+filename = "copyfoxies-2.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VmFTbxHn/versions/3p7AS7dV/copyfoxies-2.2.1.jar"
+hash-format = "sha1"
+hash = "8834dec54b0abf6342f03c2b45d56e091ec94be9"
+
+[update.modrinth]
+mod-id = "VmFTbxHn"
+version = "3p7AS7dV"

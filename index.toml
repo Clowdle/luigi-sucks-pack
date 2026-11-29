@@ -1407,3 +1407,33 @@ metafile = true
 file = "mods/corpse.pw.toml"
 hash = "ed93d5324c88a2afb07f1b7772f1b88967f2f653ec292a4acb0a0f7cf7636d3e"
 metafile = true
+
+[[files]]
+file = "mods/create-tfmg.pw.toml"
+hash = "f4703da98a7a77ad21904f041008584f34da9152fe9368233f39e8874fd0cd53"
+metafile = true
+
+[[files]]
+file = "mods/create-big-cannons.pw.toml"
+hash = "622b2f4d9d92d4a4ae1fcaf6511d77480060de7b9fc4ca2806eda99006b70bd2"
+metafile = true
+
+[[files]]
+file = "mods/create-big-cannons-going-ballistic.pw.toml"
+hash = "f77eba8d82d1652c3730cf36ca1c328ad25d8308eae22c986b9a4d8950408848"
+metafile = true
+
+[[files]]
+file = "mods/ritchies-projectile-library.pw.toml"
+hash = "4790f81fac1ae7694f916c1732ca81483c468e2e1f5d52ebb75c890baa874d7a"
+metafile = true
+
+[[files]]
+file = "mods/create-copyfoxes.pw.toml"
+hash = "0dd98c21375d137fecc6d1e4cfa4ad981e207515184abeb63c5f36d0ecfd4508"
+metafile = true
+
+[[files]]
+file = "mods/create-framed.pw.toml"
+hash = "6356abb4b859c40c01384cccd9cc16d18fe491622f950c80474699e0e8c44e00"
+metafile = true
