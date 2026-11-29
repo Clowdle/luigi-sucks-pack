@@ -1,0 +1,12 @@
+name = "Armor Durability HUD"
+filename = "armorhud-4.1-1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/hAG5PWoN/versions/Xh54bCdS/armorhud-4.1-1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "6869535f2db526e9c3a3c139f859436ff12c0db6"
+
+[update.modrinth]
+mod-id = "hAG5PWoN"
+version = "Xh54bCdS"

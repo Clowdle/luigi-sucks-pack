@@ -1,0 +1,3 @@
+[common.logging.warning]
+	showModCompatibilityWarningsOnStartup = false
+	showGarbageCollectorWarning = false

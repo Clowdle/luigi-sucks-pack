@@ -1437,3 +1437,18 @@ metafile = true
 file = "mods/create-framed.pw.toml"
 hash = "6356abb4b859c40c01384cccd9cc16d18fe491622f950c80474699e0e8c44e00"
 metafile = true
+
+[[files]]
+file = "mods/distant-horizons.pw.toml"
+hash = "373e972f90598057c89126274a4f3964a8f80cc2f32d0c6bb6d1b491dd009d54"
+metafile = true
+
+[[files]]
+file = "mods/armor-durability-hud.pw.toml"
+hash = "e604a8577ce8b1e3d77ccb9983e58584ba40212a8915eb5f7b471d2f26a3432e"
+metafile = true
+
+[[files]]
+file = "config/DistantHorizons.toml"
+hash = "ec5e331af418a367006edeeaae86c9c572f5d0f6902e54c5f6b0452e68427511"
+preserve = true

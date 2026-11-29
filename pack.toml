@@ -1,12 +1,12 @@
 name = "Luigi Sucks Homestead"
 author = "Clowdle"
-version = "3.0.16"
+version = "3.0.17"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "443c3b2c971ae64ef8ba002acb46341f96d5920119d875a6d1199b1a45e3927e"
+hash = "f58dc58ddfdc8143d62b1835d99070ebf8588b2c6f71d1cc5b152530685f98bb"
 
 [versions]
 minecraft = "1.21.1"
