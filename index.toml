@@ -1397,3 +1397,8 @@ metafile = true
 [[files]]
 file = "kubejs/client_scripts/pack_keybinds.js"
 hash = "688d930314fdfa350e13e9c74eaf82eca725438ea790dea20c3d2d858495ee2c"
+
+[[files]]
+file = "mods/vanilla-backport.pw.toml"
+hash = "a16c7fa08185e0e65a8086af7cabf6f0874819b504a3fde3a664942e898c3433"
+metafile = true
