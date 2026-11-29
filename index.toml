@@ -1467,3 +1467,7 @@ metafile = true
 file = "mods/cc-tweaked.pw.toml"
 hash = "6767d0e8c31b9f11bcd3a95897979608a94b29e437773db40956139b0b97e03f"
 metafile = true
+
+[[files]]
+file = "config/armor-hud-config.json"
+hash = "8ba8c3af431dfb893a29d62e6ebaa5b236c1ea2fcc821f303ae8cf72c1902ccc"
