@@ -1452,3 +1452,18 @@ metafile = true
 file = "config/DistantHorizons.toml"
 hash = "ec5e331af418a367006edeeaae86c9c572f5d0f6902e54c5f6b0452e68427511"
 preserve = true
+
+[[files]]
+file = "mods/refurbished-furniture.pw.toml"
+hash = "aa2952eb59965001cc64aaf0674b17f8bea594787cc520466226e31f1ea21442"
+metafile = true
+
+[[files]]
+file = "mods/framework.pw.toml"
+hash = "b4df13d3d3b09eca0d078076e80f252c98af5d0b6a3258a6c42340fba229d123"
+metafile = true
+
+[[files]]
+file = "mods/cc-tweaked.pw.toml"
+hash = "6767d0e8c31b9f11bcd3a95897979608a94b29e437773db40956139b0b97e03f"
+metafile = true
