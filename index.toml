@@ -1471,3 +1471,293 @@ metafile = true
 [[files]]
 file = "config/armor-hud-config.json"
 hash = "8ba8c3af431dfb893a29d62e6ebaa5b236c1ea2fcc821f303ae8cf72c1902ccc"
+preserve = true
+
+[[files]]
+file = "config/fancymenu/assets/background.png"
+hash = "958c0d8668c9ed500c5739b3bf0ad35817920a4ed92c2faa7317f94886e20596"
+
+[[files]]
+file = "config/fancymenu/assets/buttons/mods.png"
+hash = "6f67446418f18df2b550f1696673cea24541406bf6ee50f432e23eb381183a16"
+
+[[files]]
+file = "config/fancymenu/assets/buttons/mods_hover.png"
+hash = "082e73aea09444e8dfe569a86d17f939e699fb069425c79ceb9be915e01f999c"
+
+[[files]]
+file = "config/fancymenu/assets/buttons/multiplayer.png"
+hash = "1c85e86480bd71edea4018ff01cafba1163d940597150f910d142253b12455b1"
+
+[[files]]
+file = "config/fancymenu/assets/buttons/multiplayer_hover.png"
+hash = "03eed534c854818085304e5330ddbb16c0c6cad1b708babceba5963a602094b6"
+
+[[files]]
+file = "config/fancymenu/assets/buttons/options.png"
+hash = "154c22a5b890b4dde777bfee34f277589340af42a4853283d616f14fb6410fe4"
+
+[[files]]
+file = "config/fancymenu/assets/buttons/options_hover.png"
+hash = "12a69e8e965ca1c7635ced39082d537cf16b22c29e3ef3df69f0a7d50ad835a7"
+
+[[files]]
+file = "config/fancymenu/assets/buttons/quit.png"
+hash = "88df5aa81c16cbbdc1694dbfead58ef4c9041cd63827f87dd842c6d051b1f002"
+
+[[files]]
+file = "config/fancymenu/assets/buttons/quit_hover.png"
+hash = "e24f9532f3944d1209f4a47f9c8b9d7b56d9e22da451d36fdb93f46cb44de157"
+
+[[files]]
+file = "config/fancymenu/assets/buttons/server.png"
+hash = "798a238d8586c31c11e9a904d59ab228c16e640957396d150f45b797e055fe1f"
+
+[[files]]
+file = "config/fancymenu/assets/buttons/server_hover.png"
+hash = "bae3fe4a300717e90b12b0cd1dced33b1e90af7ccc163c7c561b9517478cfb72"
+
+[[files]]
+file = "config/fancymenu/assets/buttons/singleplayer.png"
+hash = "3b428b271771e96d503fd45ea85b057571d827cf92dd128ce842a9c6ffd78902"
+
+[[files]]
+file = "config/fancymenu/assets/buttons/singleplayer_hover.png"
+hash = "2edc7342e5b1e9090cd45e92153f26b20acf5670f489ccb20540d6a0161a0230"
+
+[[files]]
+file = "config/fancymenu/assets/cursor.png"
+hash = "bf278dcd4e5724ce5ae47ab336025064a786de2d43166d1049394452a95cba18"
+
+[[files]]
+file = "config/fancymenu/assets/cursor_off.png"
+hash = "f34957fa3e696b0ae9fd13a04fabafed4671d4f721ac90789abc76847cc1bae1"
+
+[[files]]
+file = "config/fancymenu/assets/cursor_on.png"
+hash = "0b3ab12ef3bfd6afcffb8f0641d4762c535516aa808862c25487a56a91317827"
+
+[[files]]
+file = "config/fancymenu/assets/icon16.png"
+hash = "564ac21785e6ee77958a3cb4b9110f0679cb9047f4842e95e8d3b3077544205f"
+
+[[files]]
+file = "config/fancymenu/assets/icon32.png"
+hash = "22760a5a75e47d3617d23d22a32152953725e8465882af36dd733e0a7c7a25a7"
+
+[[files]]
+file = "config/fancymenu/assets/layers/0_sky.png"
+hash = "29613e933a7880f664443008221a0029fe7443b6aa4c6feab22754ad70889aef"
+
+[[files]]
+file = "config/fancymenu/assets/layers/1_clouds.png"
+hash = "6f2856ecac80b1f765a51e9b68cce53c0b708323e1afbf23a4f60e5b7f561680"
+
+[[files]]
+file = "config/fancymenu/assets/layers/2_far_hills.png"
+hash = "d02d81c680050c8439719a085058e0699c6e1ed68c4c3f30ee518b83ce8ea584"
+
+[[files]]
+file = "config/fancymenu/assets/layers/3_mid_hills.png"
+hash = "46d2ed8de96e2be914aacb0ac1d24071c230d309cf021b9ca658bfd0ad91ea30"
+
+[[files]]
+file = "config/fancymenu/assets/layers/4_homestead.png"
+hash = "b34b2ffed44e8fc82d76d6e2ef535d7402541d89450769a5ebd820e3ae489081"
+
+[[files]]
+file = "config/fancymenu/assets/layers/5_foreground.png"
+hash = "76b0d145309cfff4435ce6ac621b385a0485bd75279d39a1686715eded8fd0b7"
+
+[[files]]
+file = "config/fancymenu/assets/layers/6_fireflies.png"
+hash = "a1ecb43de2b01f491a30f3060fc630648755b4605c96d494e0f73a85a802a1de"
+
+[[files]]
+file = "config/fancymenu/assets/logo.png"
+hash = "5e7065d169247923f67578b02f56c90762f3ca9039558d47139f0f2ad430d4f4"
+
+[[files]]
+file = "config/fancymenu/assets/splashes.txt"
+hash = "4d60cb4054ab4571c7346d744c9a2271a313c4f870b54e09970cd23098ce4173"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "6fe704795e832c61ace6ac8bbe05534fe217024d6b39e850c39cc5cba1d1f625"
+
+[[files]]
+file = "config/fancymenu/customization/bg_accessibility_options_screen.txt"
+hash = "1ad68c7d613c651fe7237ff7bb7a5bec18c328a1ecc29ae74a891efcfe092302"
+
+[[files]]
+file = "config/fancymenu/customization/bg_chat_options_screen.txt"
+hash = "2b3d31fd181c70e63e93e32c64edd3230e8d239a20c809f63b20377327b2268a"
+
+[[files]]
+file = "config/fancymenu/customization/bg_connect_screen.txt"
+hash = "65d550db4bd119358b41b172a1bc015943a965797c5ee436f38cd9b1f33c25af"
+
+[[files]]
+file = "config/fancymenu/customization/bg_controls_screen.txt"
+hash = "3da05402610136bd90b544bdf25612f1f41f2467a2a3e3cbafb97e5009e1ee30"
+
+[[files]]
+file = "config/fancymenu/customization/bg_create_world_screen.txt"
+hash = "beedc2faf1c33e59b9e91d0acc149399abb56f75d1b0bf02ca369641b5f0d66e"
+
+[[files]]
+file = "config/fancymenu/customization/bg_direct_join_server_screen.txt"
+hash = "42bf5b56e29c9e1d962218092efd51d101ec33c6a0ca02b5fb2bfc58dd98e6cc"
+
+[[files]]
+file = "config/fancymenu/customization/bg_disconnected_screen.txt"
+hash = "6a8fea65264ee9f08a199b5798b12b9a9b1645bb7c996bbe61a3090ae6e46568"
+
+[[files]]
+file = "config/fancymenu/customization/bg_edit_server_screen.txt"
+hash = "f36f757b5bfd7e47fcfa7c657fcf70675c03400549a2ed3e85917d34f286e639"
+
+[[files]]
+file = "config/fancymenu/customization/bg_generic_message_screen.txt"
+hash = "9c9d0311c2105ad67ea915be90617e338fb3ae3a575c315f88ee2a780c2658b7"
+
+[[files]]
+file = "config/fancymenu/customization/bg_generic_waiting_screen.txt"
+hash = "d6b197058d0dcbe4c1d5ec031a92a0e23acc34412890192fe8a62939671552e1"
+
+[[files]]
+file = "config/fancymenu/customization/bg_join_multiplayer_screen.txt"
+hash = "83b7732afc01aab771321eb3d98cfc4574ee84b139f83890177dbf681d055a10"
+
+[[files]]
+file = "config/fancymenu/customization/bg_key_binds_screen.txt"
+hash = "73baa6fd4c7fb012dbf4674ae2fe786186c81427f84cd1d25687b12cc7ae133c"
+
+[[files]]
+file = "config/fancymenu/customization/bg_language_select_screen.txt"
+hash = "bc240564398644ead0d797dfda82329813074a224845127a45a64ccefeef3c22"
+
+[[files]]
+file = "config/fancymenu/customization/bg_level_loading_screen.txt"
+hash = "1e87a7f643914a03d81f24964e8571247cfe86873dd915bf687c39d6370b060d"
+
+[[files]]
+file = "config/fancymenu/customization/bg_net_neoforged_neoforge_client_gui_modlistscreen.txt"
+hash = "465f1cc2c516ca9de0cc0bf4d4797a7a9cedc1e0760ee6cc826ebe026ad22a18"
+
+[[files]]
+file = "config/fancymenu/customization/bg_online_options_screen.txt"
+hash = "d93c19f16eeedbefae41847f71dcc87129ec2c0a18050491ac208e247105f53e"
+
+[[files]]
+file = "config/fancymenu/customization/bg_options_screen.txt"
+hash = "64ad314a4af6443053a9ad9dee7e264a288be9de82efea5d6e6190b6a88ada36"
+
+[[files]]
+file = "config/fancymenu/customization/bg_progress_screen.txt"
+hash = "0d9057bf9082a5b8fa7b0f80e3aba4124c7b0135562860088e901013e543ea3f"
+
+[[files]]
+file = "config/fancymenu/customization/bg_receiving_level_screen.txt"
+hash = "51f77d7d70fe210d4f3b6726a5f8dff7aee8560b4bb9dc33d347ad06b2bf57fc"
+
+[[files]]
+file = "config/fancymenu/customization/bg_select_world_screen.txt"
+hash = "610a454f92e85756c0c912f01f9eeaec6fef1c941ab107078bfd17d28738a10b"
+
+[[files]]
+file = "config/fancymenu/customization/bg_skin_customization_screen.txt"
+hash = "1369ca1b0a846825e88e27df14ee05d25c13080c898999d8278b37cd659a53b5"
+
+[[files]]
+file = "config/fancymenu/customization/bg_sound_options_screen.txt"
+hash = "e69585b1faa60a66beeebbee88c790549ffeca813213d924a19a5f8c29620a1a"
+
+[[files]]
+file = "config/fancymenu/customization/bg_video_settings_screen.txt"
+hash = "28d5bd6a5922cc94fde2cb60a2ac683f1870d3a3cc316efad2fafcc08a2c5db3"
+
+[[files]]
+file = "config/fancymenu/customization/title_screen_luigi.txt"
+hash = "e676c6c9d1d9675c83db7b6fadc77a7519cc83f28e472c707c588cd60e048bea"
+
+[[files]]
+file = "config/fancymenu/customization/universal_layout.txt"
+hash = "bb17a14627d649ee8ef3a623075909928a854711c2dd31c64a979d2a7c0fcc1c"
+
+[[files]]
+file = "config/fml.toml"
+hash = "f343c5c099043c4644f622b56e60259b1a12ebe3391961f353c93f9e8f0fcaae"
+
+[[files]]
+file = "config/simple-custom-early-loading.json"
+hash = "9ca3eb4b7e50add2af9da349eff935fa010b260a3cdba9c9c22ee58ea05d8ca1"
+
+[[files]]
+file = "config/simple-custom-early-loading/background.png"
+hash = "958c0d8668c9ed500c5739b3bf0ad35817920a4ed92c2faa7317f94886e20596"
+
+[[files]]
+file = "config/simple-custom-early-loading/logo.png"
+hash = "5e7065d169247923f67578b02f56c90762f3ca9039558d47139f0f2ad430d4f4"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/button.png"
+hash = "98d909100aa12811d6397794610830ac1b450cdfc2c03b7979dcc709e264c0e7"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/button.png.mcmeta"
+hash = "376f7d23fee59a6a44e4b22457279a58e806646487cdbffc83a87ffca7110d09"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/button_disabled.png"
+hash = "c28f01cff7ff81337beee41cc5daa544e8bc5fd6ac41a6c2ca1e21c7762f1963"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/button_disabled.png.mcmeta"
+hash = "376f7d23fee59a6a44e4b22457279a58e806646487cdbffc83a87ffca7110d09"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/button_highlighted.png"
+hash = "9f2eae67d283234ab1e2a992259814ae3a953c237d9fdeb7a2bc3af6bc82b27e"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/button_highlighted.png.mcmeta"
+hash = "376f7d23fee59a6a44e4b22457279a58e806646487cdbffc83a87ffca7110d09"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider.png"
+hash = "88acee446322fc657ccee685c10564faefd892e2b0ef9d0e8e81d7ad5e831264"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider.png.mcmeta"
+hash = "1d7ceb5aa089c51c04ed1b0fd5b34c3f035d3b51ae0f200b8fed42d6bae84bbb"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider_handle.png"
+hash = "3859fc55976b47b7661158db79e3c5cea067535633adcf673edb41f5ebeac3f0"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider_handle.png.mcmeta"
+hash = "0793f4b49bc566270fad9f9e817e4fa9d0b55b9025fa6682f3dc053726ee83f4"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider_handle_highlighted.png"
+hash = "6f6096772a4c657e0d63b5bfb57f17e97e8a8155cee62efb19d30baebe1eaa0d"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider_handle_highlighted.png.mcmeta"
+hash = "0793f4b49bc566270fad9f9e817e4fa9d0b55b9025fa6682f3dc053726ee83f4"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider_highlighted.png"
+hash = "e1074a693d0b6034404082fd7aac8c58d1783910b7eee43f26735b691707f50f"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider_highlighted.png.mcmeta"
+hash = "1d7ceb5aa089c51c04ed1b0fd5b34c3f035d3b51ae0f200b8fed42d6bae84bbb"
+
+[[files]]
+file = "mods/simple-custom-early-loading.pw.toml"
+hash = "e18ac4e2599630a0f9b17b0a8813ae2f677f60216e37030427856a5855377f9a"
+metafile = true
