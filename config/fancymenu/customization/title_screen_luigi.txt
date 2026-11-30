@@ -539,66 +539,6 @@ element {
 
 }
 
-element {
-  source = [source:local]/config/fancymenu/assets/splashes.txt
-  source_mode = text_file
-  shadow = true
-  refresh = false
-  bouncing = true
-  element_type = splash_text
-  instance_identifier = 1ea50bba-4eee-4782-8c46-e575ca406657-1796047007898
-  appearance_delay = no_delay
-  disappearance_delay = no_delay
-  fade_in_v2 = every_time
-  fade_out = every_time
-  auto_sizing = false
-  auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1084
-  auto_sizing_base_gui_scale = 0.0
-  sticky_anchor = false
-  anchor_point = top-centered
-  x = 60
-  y = 70
-  width = 100
-  height = 20
-  stay_on_screen = true
-  element_loading_requirement_container_identifier = c1bdf117-a928-47fd-af49-3aece1365d68-1796047007898
-  [loading_requirement_container_meta:c1bdf117-a928-47fd-af49-3aece1365d68-1796047007898] = [groups:][instances:]
-  enable_parallax = false
-  invert_parallax = false
-  animated_offset_x = 0
-  animated_offset_y = 0
-  load_once_per_session = false
-  layer_hidden_in_editor = false
-  advanced_rotation_mode = false
-  advanced_vertical_tilt_mode = false
-  advanced_horizontal_tilt_mode = false
-  should_be_affected_by_decoration_overlays = false
-  in_editor_color = #FFC800FF
-  advanced_posx = -2147483648
-  advanced_posy = -2147483648
-  advanced_width = -2147483648
-  advanced_height = -2147483648
-  stretch_x = false
-  stretch_y = false
-  appearance_delay_seconds = 1.0
-  disappearance_delay_seconds = 1.0
-  fade_in_speed = 5.0
-  fade_out_speed = 5.0
-  base_opacity = 1.0
-  parallax_intensity_x = 0.5
-  parallax_intensity_y = 0.5
-  rotation_degrees = 0.0
-  advanced_rotation_degrees = 0.0
-  vertical_tilt_degrees = 0.0
-  advanced_vertical_tilt_degrees = 0.0
-  horizontal_tilt_degrees = 0.0
-  advanced_horizontal_tilt_degrees = 0.0
-  scale = 1.0
-  rotation = -20.0
-  base_color = #FFFF00FF
-}
-
 vanilla_button {
   button_element_executable_block_identifier = 5e16c43e-2621-47d5-9383-9aa80d8ddb01-1796047007899
   [executable_block:5e16c43e-2621-47d5-9383-9aa80d8ddb01-1796047007899][type:generic] = [executables:]

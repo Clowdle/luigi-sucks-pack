@@ -1679,7 +1679,7 @@ hash = "28d5bd6a5922cc94fde2cb60a2ac683f1870d3a3cc316efad2fafcc08a2c5db3"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_luigi.txt"
-hash = "e676c6c9d1d9675c83db7b6fadc77a7519cc83f28e472c707c588cd60e048bea"
+hash = "2686f3ce90a5fef3a8c22afa58477b7eaa9e0af659ee58a5e02a64b4e388820c"
 
 [[files]]
 file = "config/fancymenu/customization/universal_layout.txt"
@@ -1761,3 +1761,7 @@ hash = "1d7ceb5aa089c51c04ed1b0fd5b34c3f035d3b51ae0f200b8fed42d6bae84bbb"
 file = "mods/simple-custom-early-loading.pw.toml"
 hash = "e18ac4e2599630a0f9b17b0a8813ae2f677f60216e37030427856a5855377f9a"
 metafile = true
+
+[[files]]
+file = "config/fancymenu/customization/title_screen_splash.txt"
+hash = "7ac5199059b2106792cddcb1f0c6e85da71cdbdff8401194c1c6d3dea554a9fc"
