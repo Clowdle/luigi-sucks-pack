@@ -1,0 +1,27 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = chat_options_screen
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 1796048308826
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  [loading_requirement_container_meta:fe7bc2bb-95c7-4efe-ae09-074ebbf362ed-1796048308826] = [groups:][instances:]
+}
+
+menu_background {
+  instance_identifier = 72d2dd56-2631-4afc-b5e0-6ec29c3dc7a0-1796048308826
+  background_type = image
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/background.png
+  slide = false
+  repeat_texture = false
+  parallax = true
+  parallax_intensity_x = 0.4
+  parallax_intensity_y = 0.25
+  invert_parallax = false
+  restart_animated_on_menu_load = false
+}

@@ -1,0 +1,27 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = controls_screen
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 1796048308827
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  [loading_requirement_container_meta:6ba3d40f-e51d-4052-957d-429db7ba4bd2-1796048308827] = [groups:][instances:]
+}
+
+menu_background {
+  instance_identifier = 518fba21-7c7b-4204-bd97-447df5a5268e-1796048308827
+  background_type = image
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/background.png
+  slide = false
+  repeat_texture = false
+  parallax = true
+  parallax_intensity_x = 0.4
+  parallax_intensity_y = 0.25
+  invert_parallax = false
+  restart_animated_on_menu_load = false
+}
