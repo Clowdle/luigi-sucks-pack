@@ -18,9 +18,9 @@
         "position_anchor": "TOP_CENTER",
         "position_unit": "PERCENTAGE",
         "x": 50,
-        "y": 6,
+        "y": 2,
         "size_unit": "PERCENTAGE",
-        "width": 40
+        "width": 26
       }
     }
   ],

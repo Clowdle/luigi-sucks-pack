@@ -1691,7 +1691,7 @@ hash = "f343c5c099043c4644f622b56e60259b1a12ebe3391961f353c93f9e8f0fcaae"
 
 [[files]]
 file = "config/simple-custom-early-loading.json"
-hash = "9ca3eb4b7e50add2af9da349eff935fa010b260a3cdba9c9c22ee58ea05d8ca1"
+hash = "2b80c6f017e52ebb5d0730df4de925f20c4a4e9e7cb11cc4961b40328444b1b4"
 
 [[files]]
 file = "config/simple-custom-early-loading/background.png"
