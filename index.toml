@@ -1443,10 +1443,6 @@ file = "mods/distant-horizons.pw.toml"
 hash = "373e972f90598057c89126274a4f3964a8f80cc2f32d0c6bb6d1b491dd009d54"
 metafile = true
 
-[[files]]
-file = "mods/armor-durability-hud.pw.toml"
-hash = "e604a8577ce8b1e3d77ccb9983e58584ba40212a8915eb5f7b471d2f26a3432e"
-metafile = true
 
 [[files]]
 file = "config/DistantHorizons.toml"
@@ -1468,10 +1464,6 @@ file = "mods/cc-tweaked.pw.toml"
 hash = "6767d0e8c31b9f11bcd3a95897979608a94b29e437773db40956139b0b97e03f"
 metafile = true
 
-[[files]]
-file = "config/armor-hud-config.json"
-hash = "8ba8c3af431dfb893a29d62e6ebaa5b236c1ea2fcc821f303ae8cf72c1902ccc"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/assets/background.png"
