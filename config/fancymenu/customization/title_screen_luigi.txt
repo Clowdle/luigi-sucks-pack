@@ -549,7 +549,7 @@ element {
   instance_identifier = 1ea50bba-4eee-4782-8c46-e575ca406657-1796047007898
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = first_time
   fade_out = every_time
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -623,7 +623,7 @@ vanilla_button {
   instance_identifier = mc_titlescreen_singleplayer_button
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = first_time
   fade_out = every_time
   element_loading_requirement_container_identifier = fbc07510-293f-43af-8cb2-950bc959a33d-1796047007899
   [loading_requirement_container_meta:fbc07510-293f-43af-8cb2-950bc959a33d-1796047007899] = [groups:][instances:]
@@ -696,7 +696,7 @@ vanilla_button {
   instance_identifier = mc_titlescreen_multiplayer_button
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = first_time
   fade_out = every_time
   element_loading_requirement_container_identifier = 5829da52-2669-4b71-926d-e2a0b2360a2f-1796047007899
   [loading_requirement_container_meta:5829da52-2669-4b71-926d-e2a0b2360a2f-1796047007899] = [groups:][instances:]
@@ -769,7 +769,7 @@ vanilla_button {
   instance_identifier = forge_titlescreen_mods_button
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = first_time
   fade_out = every_time
   element_loading_requirement_container_identifier = 96a6a01a-a8b8-4e63-93a0-ac7fae76d0fb-1796047007899
   [loading_requirement_container_meta:96a6a01a-a8b8-4e63-93a0-ac7fae76d0fb-1796047007899] = [groups:][instances:]
@@ -842,7 +842,7 @@ vanilla_button {
   instance_identifier = mc_titlescreen_options_button
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = first_time
   fade_out = every_time
   element_loading_requirement_container_identifier = c253ba4c-37c7-457c-9d05-0941394ba4f9-1796047007899
   [loading_requirement_container_meta:c253ba4c-37c7-457c-9d05-0941394ba4f9-1796047007899] = [groups:][instances:]
@@ -915,7 +915,7 @@ vanilla_button {
   instance_identifier = mc_titlescreen_quit_button
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = first_time
   fade_out = every_time
   element_loading_requirement_container_identifier = 5bcc0641-12b1-4503-95d9-2df638746d65-1796047007900
   [loading_requirement_container_meta:5bcc0641-12b1-4503-95d9-2df638746d65-1796047007900] = [groups:][instances:]
@@ -988,7 +988,7 @@ vanilla_button {
   instance_identifier = minecraft_logo_widget
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = first_time
   fade_out = every_time
   element_loading_requirement_container_identifier = 30c624e9-e925-4152-9006-24d03c9d62ad-1796047007900
   [loading_requirement_container_meta:30c624e9-e925-4152-9006-24d03c9d62ad-1796047007900] = [groups:][instances:]
@@ -1056,7 +1056,7 @@ vanilla_button {
   instance_identifier = minecraft_splash_widget
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = first_time
   fade_out = every_time
   element_loading_requirement_container_identifier = d75829f9-79c3-417e-b056-f0179560a386-1796047007900
   [loading_requirement_container_meta:d75829f9-79c3-417e-b056-f0179560a386-1796047007900] = [groups:][instances:]
@@ -1124,7 +1124,7 @@ vanilla_button {
   instance_identifier = minecraft_realms_notification_icons_widget
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = first_time
   fade_out = every_time
   element_loading_requirement_container_identifier = eee87b0c-d388-47cf-80af-0ac69237b8d6-1796047007900
   [loading_requirement_container_meta:eee87b0c-d388-47cf-80af-0ac69237b8d6-1796047007900] = [groups:][instances:]
@@ -1192,7 +1192,7 @@ vanilla_button {
   instance_identifier = mc_titlescreen_realms_button
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = first_time
   fade_out = every_time
   element_loading_requirement_container_identifier = 40fdf6d0-d77a-4f81-abf7-c48ed9549f0b-1796047007900
   [loading_requirement_container_meta:40fdf6d0-d77a-4f81-abf7-c48ed9549f0b-1796047007900] = [groups:][instances:]
@@ -1260,7 +1260,7 @@ vanilla_button {
   instance_identifier = minecraft_branding_widget
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = first_time
   fade_out = every_time
   element_loading_requirement_container_identifier = b5e196e7-2f52-412a-a085-6cb16e385f93-1796047007900
   [loading_requirement_container_meta:b5e196e7-2f52-412a-a085-6cb16e385f93-1796047007900] = [groups:][instances:]
@@ -1332,7 +1332,7 @@ element {
   custom_element_layer_name = Cursor
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = first_time
   fade_out = every_time
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -1415,7 +1415,7 @@ element {
   custom_element_layer_name = Cursor
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = first_time
   fade_out = every_time
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
@@ -1500,7 +1500,7 @@ element {
   custom_element_layer_name = Splash click
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = every_time
+  fade_in_v2 = first_time
   fade_out = every_time
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
