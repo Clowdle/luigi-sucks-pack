@@ -1,0 +1,12 @@
+name = "Spider Overhaul"
+filename = "SpiderOverhaul-0.1.0-NeoForge-v1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jEnrr5I7/versions/EjlpAlgq/SpiderOverhaul-0.1.0-NeoForge-v1.21.jar"
+hash-format = "sha1"
+hash = "701bbf632e1be4f5ff8d06a3225a9b96358f8059"
+
+[update.modrinth]
+mod-id = "jEnrr5I7"
+version = "EjlpAlgq"

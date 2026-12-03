@@ -1,0 +1,12 @@
+name = "Beltborne Lanterns"
+filename = "beltborne_lanterns-1.2.7-neoforge+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NUFDZAKS/versions/EJtEIU6u/beltborne_lanterns-1.2.7-neoforge%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "7a8521c556b920107283886312fff2cb8f275777"
+
+[update.modrinth]
+mod-id = "NUFDZAKS"
+version = "EJtEIU6u"

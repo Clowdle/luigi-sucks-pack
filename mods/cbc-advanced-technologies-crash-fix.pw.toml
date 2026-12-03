@@ -1,0 +1,12 @@
+name = "CBC: Advanced Technologies Crash Fix"
+filename = "cbcatfix-1.1.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZRVMkNDQ/versions/LcgTsZDX/cbcatfix-1.1.4.jar"
+hash-format = "sha1"
+hash = "4492395032a84cdef554f6de94084b60ea3889c3"
+
+[update.modrinth]
+mod-id = "ZRVMkNDQ"
+version = "LcgTsZDX"

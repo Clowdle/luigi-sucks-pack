@@ -1,0 +1,12 @@
+name = "Create: Rubberworks Compat (data pack)"
+filename = "CreateRubberworks_Compat_v7.zip"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9205/818/CreateRubberworks_Compat_v7.zip"
+hash-format = "sha1"
+hash = "42f562a4a5d0b9c5af9e97e2296dfa48b95669cc"
+
+[update.curseforge]
+file-id = 9205818
+project-id = 1540335

@@ -1,0 +1,12 @@
+name = "Create: Redstone Link GUI"
+filename = "createredstonelinkgui-1.21.1-1.9.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GhtD1QcW/versions/s8Yw7I6l/createredstonelinkgui-1.21.1-1.9.2.jar"
+hash-format = "sha1"
+hash = "408f1af35409f8931171dc9c5ab724b762bf65c1"
+
+[update.modrinth]
+mod-id = "GhtD1QcW"
+version = "s8Yw7I6l"

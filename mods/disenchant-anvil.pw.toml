@@ -1,0 +1,12 @@
+name = "Disenchant Anvil"
+filename = "disenchantanvil-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eZi0SFnt/versions/bukzUrNi/disenchantanvil-1.0.0.jar"
+hash-format = "sha1"
+hash = "f959bc2ccc76bf267376c1718fe9f87006b19d49"
+
+[update.modrinth]
+mod-id = "eZi0SFnt"
+version = "bukzUrNi"

@@ -1,0 +1,12 @@
+name = "Ragdoll Reactions"
+filename = "ragdoll_reactions-1.21.1-0.8.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6awFMFjR/versions/ITBE1E6c/ragdoll_reactions-1.21.1-0.8.0.jar"
+hash-format = "sha1"
+hash = "d83c0ae9c4edc45fd9607f2758a3c4734827d3ca"
+
+[update.modrinth]
+mod-id = "6awFMFjR"
+version = "ITBE1E6c"

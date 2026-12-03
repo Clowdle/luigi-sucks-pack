@@ -1,0 +1,12 @@
+name = "Easy Name Tags"
+filename = "easynametags-1.21.1-a.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6513/271/easynametags-1.21.1-a.jar"
+hash-format = "sha1"
+hash = "e9d62c8294ed6ad00fd225f6ea0667089b9d427e"
+
+[update.curseforge]
+file-id = 6513271
+project-id = 923018

@@ -1,0 +1,12 @@
+name = "Create: Lift n' Load"
+filename = "Lift-n-Load-1.21.1-1.0c.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/aJR8vXL6/versions/G7N1k717/Lift-n-Load-1.21.1-1.0c.jar"
+hash-format = "sha1"
+hash = "60ad240e61882701b611f762651bccd58a3dd232"
+
+[update.modrinth]
+mod-id = "aJR8vXL6"
+version = "G7N1k717"
