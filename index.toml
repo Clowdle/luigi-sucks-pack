@@ -650,6 +650,21 @@ hash = "f515985def268d7b1c54114750346583296802892aecb78589f81dc0b6bd47f2"
 metafile = true
 
 [[files]]
+file = "config/openloader/packs/create-style-interface-rp.pw.toml"
+hash = "e0f6fd4945acc9d1035c415ded264bebeb8351a2e2aa4e0e1da5f81b1ed96c74"
+metafile = true
+
+[[files]]
+file = "config/openloader/packs/create-style-sophbackpacks-rp.pw.toml"
+hash = "d7cfd2ed2d88c9f18bf7d0a3195152b3872af93c2c4a0f6bc5915b5fda2d84d3"
+metafile = true
+
+[[files]]
+file = "config/openloader/packs/create-style-sophstorage-rp.pw.toml"
+hash = "604daad63feb98713b0b1cb06230c46982ceb797fba720ea14eedcee04e9dbef"
+metafile = true
+
+[[files]]
 file = "config/openloader/packs/create-trash-cans-rp.pw.toml"
 hash = "fd24443669d3ac8a059505ad1ca145dcf8e956ae0bcc485abe0044e14b7726fc"
 metafile = true

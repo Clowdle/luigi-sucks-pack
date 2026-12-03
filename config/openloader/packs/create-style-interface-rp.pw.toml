@@ -1,0 +1,12 @@
+name = "Create Style Interface (resource pack)"
+filename = "Create Style Interface 1.21 - v0.3.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8663/297/Create%20Style%20Interface%201.21%20-%20v0.3.zip"
+hash-format = "sha1"
+hash = "ebfd8fcf026cc58ec246f7b55e8690091bf5fb3c"
+
+[update.curseforge]
+file-id = 8663297
+project-id = 1239346
