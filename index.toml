@@ -1805,10 +1805,6 @@ file = "mods/create-connected.pw.toml"
 hash = "9a48a2131b044c0ec1bfe9941d9107844c24648bd915113b0f066c638e04d8b6"
 metafile = true
 
-[[files]]
-file = "mods/create-mob-spawners.pw.toml"
-hash = "8a07ebee40ed0b057212d17a7d072ad5bf6ce82c3087c582c9afa553721f625f"
-metafile = true
 
 [[files]]
 file = "mods/create-diesel-generators.pw.toml"
