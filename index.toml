@@ -1754,3 +1754,83 @@ file = "mods/simple-custom-early-loading.pw.toml"
 hash = "e18ac4e2599630a0f9b17b0a8813ae2f677f60216e37030427856a5855377f9a"
 metafile = true
 
+
+[[files]]
+file = "mods/create-aeroworks.pw.toml"
+hash = "47112b035eaccbd464c66b9844aef85a0e9406305ad94fdb9f1ba4defd18d7b0"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
+hash = "67b8d6e6887850061bf2da739cdc2ce6ab559c5eed4056e9a9b86f8820e14c2f"
+metafile = true
+
+[[files]]
+file = "mods/synaxis.pw.toml"
+hash = "756f2de24878459759a043f6e17bba15bf36180c2d656347f0bce0bc5a0916b2"
+metafile = true
+
+[[files]]
+file = "mods/create-propulsion-simulated.pw.toml"
+hash = "29f6253b6a3c9b3cb98c5fe79e352db5f745bff01a92f0b96bd8cdbe6ca037cd"
+metafile = true
+
+[[files]]
+file = "mods/create-deep-seas.pw.toml"
+hash = "df27856671334e68224b6d582f70b79a6789c02e696578685b09ee7cb92fa542"
+metafile = true
+
+[[files]]
+file = "mods/drive-by-sable.pw.toml"
+hash = "a7869d6c0a5cdbfb47d8a916436b78becc69f2d8e81c85944517ab0ba044214b"
+metafile = true
+
+[[files]]
+file = "mods/create-tracks-plus.pw.toml"
+hash = "6461e8e0846fb3df2d22aee5cc8befca5eb2f2507b63d937ab927068d9abb691"
+metafile = true
+
+[[files]]
+file = "mods/create-crafts-additions.pw.toml"
+hash = "579994543ecf575388cc5b8d79add7bcdf96fdd32c383c182f568a573e534d08"
+metafile = true
+
+[[files]]
+file = "mods/create-stuff-additions.pw.toml"
+hash = "8226b1b40d685f6c2be410c4b77c32c728878ea0580427704a0d978ed27ff48c"
+metafile = true
+
+[[files]]
+file = "mods/create-connected.pw.toml"
+hash = "9a48a2131b044c0ec1bfe9941d9107844c24648bd915113b0f066c638e04d8b6"
+metafile = true
+
+[[files]]
+file = "mods/create-mob-spawners.pw.toml"
+hash = "8a07ebee40ed0b057212d17a7d072ad5bf6ce82c3087c582c9afa553721f625f"
+metafile = true
+
+[[files]]
+file = "mods/create-diesel-generators.pw.toml"
+hash = "a1a0e38611b8950dfd29079e253c7fc5394ca57f04e45c7650c856d22ee14f0e"
+metafile = true
+
+[[files]]
+file = "mods/create-enchantment-industry.pw.toml"
+hash = "dc3f4388785b1a84d6fab8ff5f88b99929edec299086ebc9eae43ebf314764f6"
+metafile = true
+
+[[files]]
+file = "mods/create-dragons-plus.pw.toml"
+hash = "94869614d4de7d5067857b88ceb34298ccf7bedb9ea7b35c5a9ff4e1e37cee26"
+metafile = true
+
+[[files]]
+file = "mods/ldlib2.pw.toml"
+hash = "ec9f75099ca1254432e707b27f18b1e9426e88eca4cabaf52ef543dfeaa47ab5"
+metafile = true
+
+[[files]]
+file = "mods/sable-photomancy.pw.toml"
+hash = "94b7fff1bdf6a9bd90376f4048a171d141112f53cebce9d2ed869f6850a636fd"
+metafile = true

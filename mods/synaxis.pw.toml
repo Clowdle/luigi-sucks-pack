@@ -1,0 +1,12 @@
+name = "Synaxis"
+filename = "synaxis-1.6.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/aJewFWOb/versions/nm5hV39x/synaxis-1.6.3.jar"
+hash-format = "sha1"
+hash = "45098489a364e4a50ebf4e3b10074292b7aa84ad"
+
+[update.modrinth]
+mod-id = "aJewFWOb"
+version = "nm5hV39x"
