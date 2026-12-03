@@ -469,7 +469,6 @@ hash = "bb17a14627d649ee8ef3a623075909928a854711c2dd31c64a979d2a7c0fcc1c"
 [[files]]
 file = "config/fancymenu/options.txt"
 hash = "efc9263ff2558b31a1907f2c9d7d29a7db37280e961727cb668c6ec3b6116ddd"
-preserve = true
 
 [[files]]
 file = "config/fml.toml"
