@@ -2137,14 +2137,7 @@ hash = "de08db2e23d6b43823a4fe465f97a1e1e7ac1be16e99168a9cae993f40b13ea5"
 file = "config/rusticdelight-common.toml"
 hash = "bd047a44a6aef4e0136743da0b691a4855c69b04164a6ab790505c158342022d"
 
-[[files]]
-file = "config/sable_sa_compat-client.toml"
-hash = "a573f4f83354fc56a1bd67032a5cce28c40117e3d0a8a9908e9bd7fbc7db934f"
-preserve = true
 
-[[files]]
-file = "config/sable_sa_compat-common.toml"
-hash = "405cbedec4112bf2ec4b790247dc5fd87ec16b71c834dbaee9fed2c02f6ce24e"
 
 [[files]]
 file = "config/sablejade-client.toml"
@@ -2378,10 +2371,6 @@ file = "mods/create-radars.pw.toml"
 hash = "23b6e3e45dac2d0e0c1a42efc5146265b836a6f68e83208ea842c13ffd53cce8"
 metafile = true
 
-[[files]]
-file = "mods/create-stuff-n-additions-x-sable-aeronautics-compat.pw.toml"
-hash = "4aeca6c2b98d3e6f6c3cab641c0ed2f93efb9d30be05f5d5fb036dc5a5051201"
-metafile = true
 
 [[files]]
 file = "mods/create-tweaked-controllers.pw.toml"
