@@ -1,0 +1,12 @@
+name = "FTB Quests Create (resource pack)"
+filename = "Create FTB Quests 1.0.zip"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7913/337/Create%20FTB%20Quests%201.0.zip"
+hash-format = "sha1"
+hash = "1a543c1e7650730eb0ff64df5b53e007d8443fbc"
+
+[update.curseforge]
+file-id = 7913337
+project-id = 1511504

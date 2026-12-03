@@ -1,0 +1,12 @@
+name = "Create Aeronautics: Explosion Physics"
+filename = "aeronautics_blast_physics-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8861/262/aeronautics_blast_physics-0.1.0.jar"
+hash-format = "sha1"
+hash = "57bfb23f39e3381ba7b178db3a6af0e8d3d1834b"
+
+[update.curseforge]
+file-id = 8861262
+project-id = 1691834

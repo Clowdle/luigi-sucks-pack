@@ -1,0 +1,12 @@
+name = "Easy Wind Charges for Aeronautics"
+filename = "easy_wind_charges-1.0.0-neoforge-1.21.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/InmkUV1K/versions/zenPMXnH/easy_wind_charges-1.0.0-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "85ca72eec402712f7c09749318aea82ca0cd857a"
+
+[update.modrinth]
+mod-id = "InmkUV1K"
+version = "zenPMXnH"

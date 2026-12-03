@@ -1,0 +1,12 @@
+name = "Simplest Paxels"
+filename = "simplest_paxels-1.21.1-1.0.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/45YFF9rc/versions/fTEFVsGr/simplest_paxels-1.21.1-1.0.6.jar"
+hash-format = "sha1"
+hash = "9f2c76661a2e797832a2ce80dd18c620094b5153"
+
+[update.modrinth]
+mod-id = "45YFF9rc"
+version = "fTEFVsGr"

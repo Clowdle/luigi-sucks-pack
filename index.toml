@@ -1835,3 +1835,670 @@ metafile = true
 file = "mods/just-enough-resources.pw.toml"
 hash = "437fceadeb2348276285ac8d0ba656fbab775be55cec9a39a83e9c6fbb2df5ed"
 metafile = true
+
+[[files]]
+file = "config/aeronautics_blast_physics-server.toml"
+hash = "5dbc5e4591eca6852267f3eceea7385b067aeb9138003f270f370ebb42161a6f"
+
+[[files]]
+file = "config/aeronautics_utility_objects-server.toml"
+hash = "edea082f1cc16fd1ceff50c9a7166ae98e8e1239346a47b157d5055355542af7"
+
+[[files]]
+file = "config/betterdays-common.toml"
+hash = "89b3759d25318fab6df639954eecf1323f4f43da8588f4b6dc87d87d7bc023fa"
+
+[[files]]
+file = "config/cbc_at-server.toml"
+hash = "a1e10ddc8e53b5979307cecc089e0673c87c1af40ad2de0831de6ef2a90e899c"
+
+[[files]]
+file = "config/cbcatfix-server.toml"
+hash = "341b53ef2de106ed91ec711dc745774ffbdd1927622e6b9e0d37378e79d68c31"
+
+[[files]]
+file = "config/climbable_ropes-client.toml"
+hash = "f9bfb0bbfc40e8bf7069010c6d1d5c9536b493377fb9ec3529338d7a0e35f5ab"
+preserve = true
+
+[[files]]
+file = "config/climbable_ropes-server.toml"
+hash = "54c68b969f18965c7fd3c57aa147ef659a89187cedf73d48fb5bfb598ce81242"
+
+[[files]]
+file = "config/constructionwand-client.toml"
+hash = "5c3c02783e76c578b1ad55b689bed19ac4eeca1c1306586a660282ad0dadd29c"
+preserve = true
+
+[[files]]
+file = "config/constructionwand-server.toml"
+hash = "4156df23bc2b69bf625dfca27c00eddd2f611a7fe5bd04ce19fed46bb6057fac"
+
+[[files]]
+file = "config/create_aeronautics_automated_logistics-client.toml"
+hash = "9d6a32a21e0a6f9031da28b1a22dc4811a90db447acb2ad23466745677e5ad67"
+preserve = true
+
+[[files]]
+file = "config/create_aeronautics_automated_logistics-common.toml"
+hash = "afb3d5d1412f15135fdc006a93e2edd605379a74b0141f3e8a537d23263e6346"
+
+[[files]]
+file = "config/create_aeronautics_throwable_rope_connector-common.toml"
+hash = "1bc0378dfeae3168554d69d6d89886bb72e812e0f93fb9984af90b02f99df150"
+
+[[files]]
+file = "config/create_aeronautics_toolgun-client.properties"
+hash = "3261357d51a5510d1b9b5f87a80050bab63f72c754e0914ca7779ec7f0c8d5b5"
+preserve = true
+
+[[files]]
+file = "config/create_aeronautics_toolgun-container.toml"
+hash = "aeec1224613abeb3a72d221959d391af0be0770fbd3bd5bb063a01569d78fc64"
+
+[[files]]
+file = "config/create_aeronautics_toolgun-server.toml"
+hash = "bed0d82c443ba94d2281e9080cf19e259114a9d106de777a479f6bb0f6a1a50f"
+
+[[files]]
+file = "config/create_flight_control-server.toml"
+hash = "8cdb1679c268725396f7e7b953287dbf8bfc7ea0007d0a5dba29782f005c634e"
+
+[[files]]
+file = "config/create_high_seas-server.toml"
+hash = "3b07e6141ffb28ddbe53bf6458e2e3df339298f2a650a2074bef0251c78ca409"
+
+[[files]]
+file = "config/create_hypertube-client.toml"
+hash = "25400eab973ba2d5cee6b6beaba0eecb75d597843124c2596ea7f4d0d2622749"
+preserve = true
+
+[[files]]
+file = "config/create_hypertube-server.toml"
+hash = "edf87b24340f03676cdbec440ebd6eea20aa1442b3b13a79899e1f741fe7ed44"
+
+[[files]]
+file = "config/create_lnl-server.toml"
+hash = "6d15b795f7c43f61b70248987e4fce05235e453e6907731f63083cfef8fb4803"
+
+[[files]]
+file = "config/create_radar-client.toml"
+hash = "2699cc52d9e9b788db365d17a73cfd1a2e57d912a3c3734b5c7da00fcbebb45f"
+preserve = true
+
+[[files]]
+file = "config/create_radar-server.toml"
+hash = "a86658e50ec9e68f43d1135cc64b382913f61671dc4a32900d3e80224ee050b2"
+
+[[files]]
+file = "config/create_sa_curios_jetpacks-common.toml"
+hash = "eababd1bb6f6fb7c264a2a2fa3ac040823b104ad24bbdf06657a107e0f4765a6"
+
+[[files]]
+file = "config/create_submarine-vortex.toml"
+hash = "239a9ed86f5ced65c2c5768eb7b7389004bdd82519d7a885cf1f67d3566f4cf3"
+
+[[files]]
+file = "config/createaddition-common.toml"
+hash = "578e11f1bc71d9edc8bcb5de99d089422ce5faf301044f91c9bd24e510576ceb"
+
+[[files]]
+file = "config/createpropulsion-common.toml"
+hash = "0b3b1bb7b862771ab9fcb89ece1a29a7e9f575e2da6cc1b6ecf3d55b6a809bcc"
+
+[[files]]
+file = "config/createthrusters-server.toml"
+hash = "0a88d8ec3e8c12c6db8d86e2e8876726f3f6fbabfd4c393b1eed8a1117175637"
+
+[[files]]
+file = "config/createtweakedcontrollers-client.toml"
+hash = "3bd246c57a113dbc00ab48a1afacd6024082d852ed89bcdd4fb4669cb722e385"
+preserve = true
+
+[[files]]
+file = "config/creatorsword-common.toml"
+hash = "d2d84be9a759efcd88d52fbd5ea74f5e3806f2d03a6e1b3b9a45cb8454eb51a1"
+
+[[files]]
+file = "config/creatorsword-server.toml"
+hash = "4d78f483cc416b6c90e215c8515a7e5f0cc190eb4f9d17a7d1ca8f54c4f87da5"
+
+[[files]]
+file = "config/dndesires-client.toml"
+hash = "4e031d691b0ba66366b0cdecc34925f540feec7f3b4617c572f0a0dee63e172f"
+preserve = true
+
+[[files]]
+file = "config/dndesires-server.toml"
+hash = "5531577f4e8150519e15d8c6b28a17818f9621c82b9ab2a08a0847dc9feb3507"
+
+[[files]]
+file = "config/drivebysable-common.toml"
+hash = "e29e5375d71aa977aee96725ee75b4d215b0c862088175ebcd832692c1125d1f"
+
+[[files]]
+file = "config/ftblibrary-client.snbt"
+hash = "05e182e5ea2cb6a00691f7c7229302cc93951a5800b0e2894535822ec03082d4"
+preserve = true
+
+[[files]]
+file = "config/ftbquests-client.snbt"
+hash = "1aad536e4bf4ac32fd3f994e43af2792e5347ac37e40d1f8430dde45c9468f5c"
+preserve = true
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "003ef23a168f97c15b1ae79859cef8522cdb063c905809060432f8dc12b7d23b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/aeronautics.snbt"
+hash = "1f6b0946b028542daf837c8aebd6dea4b46dd3191a16593a891a1435308cf93a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/aeroworks.snbt"
+hash = "2d8dcd618501c3cf15d543877aadf1a80785c5b5cff061e9117e25de0e09e931"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/cc_tweaked.snbt"
+hash = "2e6ff5f6bc934f0b51011cd4a43123f19bcbd0a043a7654bee3965af1e07538c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/confectionary.snbt"
+hash = "d1f34d7ce22afae4c91879207a6a2526a8da998b2d70c39997042b85e727c63d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/connected.snbt"
+hash = "fc05766fc0785298b10a48333fef84323663ebbe7b37a5bf5066a6de7f5b0c7b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/crafts_and_additions.snbt"
+hash = "65632156d363fa80a4306963912c5fc26c2ceadc2a6f0a04e56a715d83152b18"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create_58fd0ddd46ef0a83.snbt"
+hash = "57ec2f64dfcf2505b9cc3c63a913ffc8d61aa9dc74bde1602a72df59d8362074"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create_big_cannons.snbt"
+hash = "3162779b2e52a3dd83ac7af83171863f179aec04137ac3e0f46018c8796a7e1a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create_deep_seas.snbt"
+hash = "bd2eefb9831107d6d3def54fbe43dfa2fb3aa4147cdb657ce3c5eb59fe5c142a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create_diesel_generators.snbt"
+hash = "632393b11bd496b52d233250f311438fe2769616ddf671d5568e7ef4e7a9f6ea"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create_stuff_and_additions.snbt"
+hash = "49d9fa419684a5f792d2d951c30238c47c065505f987053e37edc5792d57e7a3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/enchantment_industry.snbt"
+hash = "1bdfee77951f7955ecf5f7bc2c84c32eb006e0b2d55e7f7d9febf7512203104e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/farmers_delight.snbt"
+hash = "d53f7065714fa4618207e0e08d396a6045754701f7a3ea1c9e7d9c7cfff43b54"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/flight_control.snbt"
+hash = "9ecbb480c744739975e2980ef274ae12d761ca2cb44edaa14ed3708daf3a0acc"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gadgets_and_gizmos.snbt"
+hash = "ccd610c6980c6483ab5d8111fca318a930cb97e3eb70472b1c8d7f9882828b2a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/handy_stuff.snbt"
+hash = "b6de7496e39f686d2d034db6042a263a2a2d4eaf58fee78285290a1541e076f2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/propulsion.snbt"
+hash = "5f90ba9ca849ba9f925a232c839c8557309d0306ce5693f49a2227de21fea4ef"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/sophisticated_systems.snbt"
+hash = "8a77549001bb0d34ec785dab4a18446a8ee3c9e8d23f0d9fcfdd2cfd51961654"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synaxis.snbt"
+hash = "f296d352022adf77f3e939b389e3db82d6098b34d261545bd9e52670c0977614"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/welcome_chapter.snbt"
+hash = "dabe8ce14976acb1a5e428cdb5eab5d9f780f9d3a9f0a61d4e4849bb6dbbdabf"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "9c6061cc910b74335fc190642beef1db067ba8f3cdf9ed1f3f6b6a286b2407e8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "be7a912cb368ff126a62adaaa099b2ff3a0b8aa0cdef36ce3a80d261afedaa5f"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/0094fb81ef8c9ec7.snbt"
+hash = "8f0a4a76a1aa2a24bfb9c965301c739e6778629d97eae7dd0981f18c477c6d2a"
+
+[[files]]
+file = "config/ftbquestsentityvis/client.toml"
+hash = "343375cb625027e3489a2e49a69bd3e8f24d435306d8ac75b1ce656406c5bd59"
+preserve = true
+
+[[files]]
+file = "config/ftbteams-server.snbt"
+hash = "9bd37cc28e98715609164df1cf0320a92ed64ee25640844664246956bbfe03ae"
+
+[[files]]
+file = "config/hostile_skies-common.toml"
+hash = "eabc62a46479e7cde4d374d0f1972fc13a6626030d6b694ed4edf88412c2050f"
+
+[[files]]
+file = "config/hotstuff-common.toml"
+hash = "1d130e88d3c536643e5b44e8c30cca568f9a12a86c36a852eb5049487372f58b"
+
+[[files]]
+file = "config/jeresources-common.toml"
+hash = "b8e340097e9b479a5d66593f01c1c84a8a8fdc1ed960eccb11676ee7612537e2"
+
+[[files]]
+file = "config/ldfix-common.toml"
+hash = "8e7cefa76381d9b3034e968765668ad2f40cfc15d5be83148460bce25f217a47"
+
+[[files]]
+file = "config/measurements-client.toml"
+hash = "c62c112c58ad1891f58418fea13dbcd94b5669d74c2a32efef6bbfb1a1f5b6b0"
+preserve = true
+
+[[files]]
+file = "config/openloader/packs/EvilAirFixer.zip"
+hash = "70d65fc80f19002b283cfc22582721aa0896584153b33cf14dec4daa9b01fc68"
+
+[[files]]
+file = "config/openloader/packs/ccc.zip"
+hash = "4a78c8af8a1810229fd955b656ec675ed99a30c780b666b92704a58d84af9371"
+
+[[files]]
+file = "config/openloader/packs/ftb-quests-create-rp.pw.toml"
+hash = "9dfcd392791e68f83c16f35a46db75103dab6d08b4b8cc9e49df2f7a9dde9648"
+metafile = true
+
+[[files]]
+file = "config/openloader/packs/shvairPressure.zip"
+hash = "6a548c932c0a061eb1a1744eb41a440ca55de27cf317ba763008d7570d1e9b0f"
+
+[[files]]
+file = "config/openloader/packs/sturdy_leaves.zip"
+hash = "de08db2e23d6b43823a4fe465f97a1e1e7ac1be16e99168a9cae993f40b13ea5"
+
+[[files]]
+file = "config/rusticdelight-common.toml"
+hash = "bd047a44a6aef4e0136743da0b691a4855c69b04164a6ab790505c158342022d"
+
+[[files]]
+file = "config/sable_sa_compat-client.toml"
+hash = "a573f4f83354fc56a1bd67032a5cce28c40117e3d0a8a9908e9bd7fbc7db934f"
+preserve = true
+
+[[files]]
+file = "config/sable_sa_compat-common.toml"
+hash = "405cbedec4112bf2ec4b790247dc5fd87ec16b71c834dbaee9fed2c02f6ce24e"
+
+[[files]]
+file = "config/sablejade-client.toml"
+hash = "2d6d13001c969cb509a900b7f8959bf62e0a32e974a93353704a8a18160036dd"
+preserve = true
+
+[[files]]
+file = "config/sinfyukesmod-common.toml"
+hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
+
+[[files]]
+file = "config/sophisticatedbackpacks-server.toml"
+hash = "d0ba01c019ebfeac9dcf37a6c240b27436369be05a391203979a55de9d5031b7"
+
+[[files]]
+file = "config/sophisticatedcore-common.toml"
+hash = "a306f011166eeeeabcb71151bad570d991154663ecc52b8cd7232903f49f2f61"
+
+[[files]]
+file = "config/sophisticatedstorage-server.toml"
+hash = "b5e8162dd7816023d455ca767f8fc91d7a316e97e931504fc741ddac356bc277"
+
+[[files]]
+file = "config/supplementaries-common.toml"
+hash = "3a74eaafa209f5975a1c27fc585cd0854f3547071579a95d18420ec4661edf9a"
+
+[[files]]
+file = "config/torchmaster.toml"
+hash = "4765c6a67959c7a4c0e5366eb28b13f4188577d8e54bde7d07b0adc9f92bb3ad"
+
+[[files]]
+file = "config/vsfluidlink-server.toml"
+hash = "841a18b9e7ff7266c1c172cd8ad78f603d37edf512f474859468f606a2866e82"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quests/asmplogo.png"
+hash = "0371499f26659654b5ed6d0c0044d17d017064e398a4577f667e9d37b12352c7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quests/cc_header.png"
+hash = "f6e444e66dc5bb253ca775ac9bbf6f7c3fa6029c6a97d6ae83f2f58d6a07db23"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quests/cc_mobile.png"
+hash = "870f25d91b81ea7fd55aae4a7b5622af6ea009df2c15c69f0bda885ac10dde03"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quests/cc_peripherals.png"
+hash = "673fb734c34bacd5599535dbbc9a4fea62d058f321c51339f1c30f8da13c282d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quests/cc_turtle_joke.png"
+hash = "3b685a96352a6803a1cc2b586590e43113df9890e6b9dfa6801c8a8fb12aed79"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quests/get-this-asap.png"
+hash = "cab226b1023e8709475185bed10214c6970764434f3c4065482cddac07a9d51c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quests/gg_blackstone.png"
+hash = "b57b7ff0cb2040a24e28da5f636924667db5fbf15f6989dbae5bbf7d914c5995"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quests/gg_control.png"
+hash = "015b17822428cc3a5a8241467fac3236682cd327165621a825a42b6a64a8f7f8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quests/gg_gadgets.png"
+hash = "9dc7a65a4db4993ecf0d5ddce94ddc32c51ce3710b3cb7160db412686bdd1d09"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quests/gg_header.png"
+hash = "c831126df50c14ad3441c5a6efea8a55541fa3029f8298056ce7bfbd62977a0f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quests/gg_power.png"
+hash = "a7a8ee91f4463820480fe998e3e862882d46669d7e3d4b8833dbfa65b9ffde1b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quests/gg_propulsion.png"
+hash = "069a69b272ada64106c5f5c634123c0c774959faf734e71dcc89f6336c766f70"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quests/gg_ships.png"
+hash = "e8ca67284d689d437426a1c7932158e25f2c252d78374049328cc934bf18bb1f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quests/jim-video-link-icon.png"
+hash = "d7c30033cfd8466e197629d50828bf081a48c2d8509f345c1cef5a7bff02f445"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quests/jim-video-link-icon2.png"
+hash = "bc4365f6ac4ee574285dae805284cff41032b80b62f79d27d547d22f116b203f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quests/sx_header.png"
+hash = "c22bc40526dd7f1c71d9b5ae11582bfb1d05aaf565a4ce543bbb384066883b44"
+
+[[files]]
+file = "kubejs/data/create/recipe/crushing/prismarine.json"
+hash = "4e4fdee429a5555837da40bc4db54ea63fc7be5d1d5c869ddc063c8caafc6ba2"
+
+[[files]]
+file = "kubejs/data/create/recipe/crushing/wart.json"
+hash = "e15a8e93bf779f995f6fcb1f976e21237f2660b3d456c1de5235fcd8cf2fa587"
+
+[[files]]
+file = "kubejs/data/create/recipe/filling/weathered_limestone.json"
+hash = "8a684c208ae776de9c9d7a0c7b07d4eb22eb04df1c5c0963397b7771f177f832"
+
+[[files]]
+file = "kubejs/data/create/recipe/milling/wart.json"
+hash = "9782adec7b750e204506f35f22a7db9528bbf28ed4b2ed695ffdeadaf886d83b"
+
+[[files]]
+file = "kubejs/data/create/recipe/smoking/leather.json"
+hash = "30c7e7887a73de4ae21cc081383ea6eae51a19787bc409beeb29ab157e19fc51"
+
+[[files]]
+file = "mods/aeronautics-dyeable-components.pw.toml"
+hash = "0e6b0a12b85052a4f8666a5d60c7a9e32ed315ebde614c2c8065a5261334adcd"
+metafile = true
+
+[[files]]
+file = "mods/cbc-advanced-technologies-crash-fix.pw.toml"
+hash = "61f37eaccca113599be2bb06dc7f415555004bbfedda3bcfd4d83bbf6ea97691"
+metafile = true
+
+[[files]]
+file = "mods/cc-synaxis-connector.pw.toml"
+hash = "8007b8c846544eb2dd46a2d87393caeed1f9e4de94e56dc3ab6e2249ab00548a"
+metafile = true
+
+[[files]]
+file = "mods/construction-wands-revived.pw.toml"
+hash = "32730672f9b27890f4e026707609b79a97aa00da03f176b291143562b4c718e3"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-automated-logistics.pw.toml"
+hash = "642da3ce6ab808322182fe61d61dc7567fc06b7c9a29eed5d9b9a91f019fc3b4"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-climbable-rope.pw.toml"
+hash = "9df65a68aa1d82544a8df0a15cdc8481a3799ea478aa38bf5aa36d3d7af9c16f"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-compatability.pw.toml"
+hash = "dfa1eded6b65381f7b1d3f5adabe4a3f7210cc4e8e9f3fc350192963056976af"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-lift-patch.pw.toml"
+hash = "1216e0d83e5ee64ccf45e4be8c3914d2f3515fe0183150648b7a5adc694170ab"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-placeable-wheels.pw.toml"
+hash = "3529d6b5c633bdaf427bf1e6918d61cb0f023967b6d6661cd064036865c76d10"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-sable-mass-view.pw.toml"
+hash = "310bdf013725b03e424e16a67e88653949bd157552feb1d5f1e48fe1ecd964af"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-throwable-rope-connector.pw.toml"
+hash = "5473c0428b135821181b9817a9671d389472863284dab350716cc7c1e6a8f909"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-toolgun.pw.toml"
+hash = "f42aa6a5d9719ae6c2cbc9333f2b0ed5cf521fda807bcc196aa6d080f0df20eb"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-transmission-linkage.pw.toml"
+hash = "6007a8bba1a4f855d4e95e2947afc6eba4ed69c2aaf6608b2ac79cf796073627"
+metafile = true
+
+[[files]]
+file = "mods/create-avionics.pw.toml"
+hash = "8c71c763594840f3f2d022eeb06091f6c92353f5923dd4da054f3432aa346cc9"
+metafile = true
+
+[[files]]
+file = "mods/create-big-cannons-advanced-technologies.pw.toml"
+hash = "282597be1707f4b4da5af4bd696e9ba922831c318424c3e8e032efcee227baa4"
+metafile = true
+
+[[files]]
+file = "mods/create-break-levitite.pw.toml"
+hash = "d525508741a6ae77a3be0f1ea93a80ae31c3b683bae7baac29b2b805712ec94a"
+metafile = true
+
+[[files]]
+file = "mods/create-compact-flap.pw.toml"
+hash = "e7850c0ceb53d2fcb0dfa5d16edca6efd897742ced4f4973bf98230c04f3ab6c"
+metafile = true
+
+[[files]]
+file = "mods/create-confectionery.pw.toml"
+hash = "71cfeb1e1ba3501f629db0fe95aad2e4cb294af8b5ac7b6726c934b489942dd8"
+metafile = true
+
+[[files]]
+file = "mods/create-dreams-and-desires.pw.toml"
+hash = "ffb35cba847916c386f03121f4811134af08a7b174e51ec90e4e930e2a1e7891"
+metafile = true
+
+[[files]]
+file = "mods/create-flight-control.pw.toml"
+hash = "baba5083254284b135625070bf8b0cd3e0887886783041ce5dbc552bde0c190a"
+metafile = true
+
+[[files]]
+file = "mods/create-hostile-skies.pw.toml"
+hash = "6d7a9a989d8e80993c5ef333a92dc41a26510f75df2aa1e462b8acc541719b2e"
+metafile = true
+
+[[files]]
+file = "mods/create-lift-n-load.pw.toml"
+hash = "dfb3b62df8d9905a99409422049328b07239ce50d5dee1c737c58fbdb737de6a"
+metafile = true
+
+[[files]]
+file = "mods/create-radars.pw.toml"
+hash = "d2a9b4460e352dbfeb6421893c9c96fb6053b64c4ce7c9dd2eafe89f112a79e5"
+metafile = true
+
+[[files]]
+file = "mods/create-stuff-n-additions-x-sable-aeronautics-compat.pw.toml"
+hash = "4aeca6c2b98d3e6f6c3cab641c0ed2f93efb9d30be05f5d5fb036dc5a5051201"
+metafile = true
+
+[[files]]
+file = "mods/create-tweaked-controllers.pw.toml"
+hash = "b79bb557a0082fd5fd7451d6dff7e1b65b87374633593aed42352272e6ad66bc"
+metafile = true
+
+[[files]]
+file = "mods/creator-sword.pw.toml"
+hash = "ca3880285350258cfe48308ee107c6566120714362d7a169a9cf09423e2ce48f"
+metafile = true
+
+[[files]]
+file = "mods/curios-jetpacks.pw.toml"
+hash = "191cdb54bb86bd3fd334164d3df7d98e009092a6b59380b7e5f7e7b6161c1d2b"
+metafile = true
+
+[[files]]
+file = "mods/easy-wind-charges-for-aeronautics.pw.toml"
+hash = "58c4344bd5a2e59247410cd9929a7fc5112b5b8a27a6b0e2fa46c93672e50f0e"
+metafile = true
+
+[[files]]
+file = "mods/explosion-physics.pw.toml"
+hash = "917fee3dd8c1afe7320c7bc5ba91540d261ba39e12a6bdacbc77c99dbb67562b"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library.pw.toml"
+hash = "a38de4aafb062b1fbac4b7a05e9adb698eb976f3e563f2c3a37326dd8f9b6761"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests-entity-visualization.pw.toml"
+hash = "0f6f2bb285b5615198377797ec63e7e2f45a23373ebae42023b05c921dbf2a59"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests.pw.toml"
+hash = "f509076cad485df0121d920527f54e2118a77795efed2f5d99e88d2c7644343f"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams.pw.toml"
+hash = "db2453f565b3adc54affaabb9e2a9a2a73822c0711a750532a5e0105a73d9185"
+metafile = true
+
+[[files]]
+file = "mods/hots-aerostuff.pw.toml"
+hash = "698e9154ed10aafb4091604cd03e9aa5ee2375de6bb2948aed8694f501a2958f"
+metafile = true
+
+[[files]]
+file = "mods/hypertube.pw.toml"
+hash = "babd8d5a4338e353959c269d8263ecf71e47da1a448752121ad31ae1df3c85fc"
+metafile = true
+
+[[files]]
+file = "mods/jade-sable-compat.pw.toml"
+hash = "17bb829efb520702d23f5c718f393c259d5570e9e73dba4d7f92287720c5f26c"
+metafile = true
+
+[[files]]
+file = "mods/kinetic-grip.pw.toml"
+hash = "bdded89fb746b873ce9247527921143d78a5c7edb3ee63b2429511187f07a1f8"
+metafile = true
+
+[[files]]
+file = "mods/measurements.pw.toml"
+hash = "20e490ea52919879b6439b5101f7d1b3b400d31100a2a35eb2d65b4252b0ff09"
+metafile = true
+
+[[files]]
+file = "mods/physicsknife.pw.toml"
+hash = "b09cf2101c90b276f627360e6f99e5e9baec669921b0197bdbcf111436e81115"
+metafile = true
+
+[[files]]
+file = "mods/rustic-delight.pw.toml"
+hash = "55cdb56a8e905541614dc49cae2d5bcb40a60a5493545e6e8a8806002b33e6e7"
+metafile = true
+
+[[files]]
+file = "mods/sablecompat.pw.toml"
+hash = "0184e9261399767e20532572c6dcf0b7aa81187553c54c06cac0f125ad0edbd5"
+metafile = true
+
+[[files]]
+file = "mods/simple-trowel.pw.toml"
+hash = "ce04901a88de2e42c33ace9f1bbb2e7dde451f2ef42843be19ceb4eedecc8a90"
+metafile = true
+
+[[files]]
+file = "mods/simplest-paxels.pw.toml"
+hash = "5e50ded2b69c9e5962c3ad9f5394092ac6490c17cb80c2589449e84815597c20"
+metafile = true
+
+[[files]]
+file = "mods/simulated-copycats.pw.toml"
+hash = "f25e52d5035d03ed94c94627014c3abc25954d934b866cd311c062b4b00d9da5"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-air-tank.pw.toml"
+hash = "31f2223a7e9388e6d9e93cc724dce7138e9d35ada5bf7f86d1f789c16ea0b1dd"
+metafile = true
+
+[[files]]
+file = "mods/torchmaster.pw.toml"
+hash = "e58331bc9089eddba00e55d57351a2895166e1264c201d70f6fe2b5e1667c0fc"
+metafile = true
+
+[[files]]
+file = "mods/vs-hose-connectors.pw.toml"
+hash = "83e1fb9839a3f9d4e13928acf8cc102be92bfff63a281973cdd80551be20c5a6"
+metafile = true
+
+[[files]]
+file = "mods/weightworks.pw.toml"
+hash = "d8cff6a3ca4dfb13865261a0ba62d7c50db62b9e1aa6b1523b2bf60bbd9c018f"
+metafile = true
