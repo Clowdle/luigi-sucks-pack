@@ -1830,3 +1830,8 @@ metafile = true
 file = "mods/sable-photomancy.pw.toml"
 hash = "94b7fff1bdf6a9bd90376f4048a171d141112f53cebce9d2ed869f6850a636fd"
 metafile = true
+
+[[files]]
+file = "mods/just-enough-resources.pw.toml"
+hash = "437fceadeb2348276285ac8d0ba656fbab775be55cec9a39a83e9c6fbb2df5ed"
+metafile = true
