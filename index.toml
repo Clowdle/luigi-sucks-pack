@@ -2176,11 +2176,6 @@ hash = "0ab67202d5ddba01bc8a92eea1f2a96b97a42f45e9936751b05d2469315cb77b"
 metafile = true
 
 [[files]]
-file = "mods/linear-bearing.pw.toml"
-hash = "d961b7870897360be84e4b33fd6debd60803389165ba2189944af122daa0ddd0"
-metafile = true
-
-[[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "ad4b4c469b2cf481bca49eb8adb2b1524d5a4091687d4ba1a6dcd452a67eaa6c"
 metafile = true
