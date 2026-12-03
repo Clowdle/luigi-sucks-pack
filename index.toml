@@ -1408,10 +1408,6 @@ file = "mods/corpse.pw.toml"
 hash = "ed93d5324c88a2afb07f1b7772f1b88967f2f653ec292a4acb0a0f7cf7636d3e"
 metafile = true
 
-[[files]]
-file = "mods/create-tfmg.pw.toml"
-hash = "f4703da98a7a77ad21904f041008584f34da9152fe9368233f39e8874fd0cd53"
-metafile = true
 
 [[files]]
 file = "mods/create-big-cannons.pw.toml"
@@ -2993,3 +2989,21 @@ metafile = true
 file = "mods/zeta.pw.toml"
 hash = "61ed38ddec035958bd93bb7712bfff96a0167c33bebc749881b7c7ccd1f2c222"
 metafile = true
+
+[[files]]
+file = "mods/create-bits-n-bobs.pw.toml"
+hash = "71d1d40f224a9ba5a80cb67313f18d7c14aaf08ea00ac5c8a4f6eae6b4a7c887"
+metafile = true
+
+[[files]]
+file = "mods/azimuth-api.pw.toml"
+hash = "3db72ffb448865b69da2df764f01110d3cc90edf763ae12ffd59f2d982402608"
+metafile = true
+
+[[files]]
+file = "config/bits_n_bobs-common.toml"
+hash = "00757ada43adbcaa5be2a9faf0ef5daf7a24a0db6846a12ec75b747bee0bd033"
+
+[[files]]
+file = "config/bits_n_bobs-server.toml"
+hash = "893dff0a92483f684c5be7f9a4bb89df6471c244d61bf49941ee2b00de4542b5"
