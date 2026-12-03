@@ -1,0 +1,12 @@
+name = "LambDynamicLights"
+filename = "lambdynamiclights-4.8.11+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8780/227/lambdynamiclights-4.8.11%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "7b5afc75a094b4e8a7118f9856eec959b10f2422"
+
+[update.curseforge]
+file-id = 8780227
+project-id = 393442

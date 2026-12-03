@@ -1,0 +1,12 @@
+name = "Just Expressions (resource pack)"
+filename = "JustExpressions_v1.2.1.zip"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8373/455/JustExpressions_v1.2.1.zip"
+hash-format = "sha1"
+hash = "4485a851140d337fa8ecca25939db3be50a3ba59"
+
+[update.curseforge]
+file-id = 8373455
+project-id = 1009214

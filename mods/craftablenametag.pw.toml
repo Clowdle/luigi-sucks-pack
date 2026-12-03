@@ -1,0 +1,12 @@
+name = "Craftable Name Tag"
+filename = "craftable_nametag-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BURCJb3B/versions/WMveiGgU/craftable_nametag-1.21.1.jar"
+hash-format = "sha1"
+hash = "d7b988a027e035a55305a55f5effa34c31382ee9"
+
+[update.modrinth]
+mod-id = "BURCJb3B"
+version = "WMveiGgU"
