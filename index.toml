@@ -1112,12 +1112,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "4b1b97d0891c08d6215021cc7520b7b25fc8cdc4fd4cc3449178599af54a87c3"
+hash = "01b2308d1ef19169b826b7e392ca78fdb08a9d14f17fc19a210fc9b21b9dd796"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "cc746f9c886b16c20bb94093da7dc8b27eb30bf2d6890d89ce85d712708ef847"
+hash = "c446daf3e6fe14ae760c4478a1a52d2b0c509c16a757ba98efcd5fa8ddd1e5b8"
 metafile = true
 
 [[files]]
