@@ -1677,7 +1677,7 @@ metafile = true
 
 [[files]]
 file = "mods/despawn-tweaks.pw.toml"
-hash = "d0b3f4535db0fce5e2cf5ef76e1c0372468de1f84a190163432f95193f602f26"
+hash = "7b1e1fe6e1ffdd3cc6a7dbb59fa20b72e073c1146b3c16793ac755e0c559bb1c"
 metafile = true
 
 [[files]]
