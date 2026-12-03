@@ -2375,7 +2375,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-radars.pw.toml"
-hash = "d2a9b4460e352dbfeb6421893c9c96fb6053b64c4ce7c9dd2eafe89f112a79e5"
+hash = "23b6e3e45dac2d0e0c1a42efc5146265b836a6f68e83208ea842c13ffd53cce8"
 metafile = true
 
 [[files]]
