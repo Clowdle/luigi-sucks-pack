@@ -1735,6 +1735,11 @@ hash = "3abbe3049a3584632abd4db7ea48d3bbffb7383fadedf822cd08587ece7d8cc6"
 metafile = true
 
 [[files]]
+file = "mods/easy-villagers.pw.toml"
+hash = "5eaa5e675593414e89089f6680556b862663459e8b9e7d6643f79ae07616223a"
+metafile = true
+
+[[files]]
 file = "mods/easy-wind-charges-for-aeronautics.pw.toml"
 hash = "58c4344bd5a2e59247410cd9929a7fc5112b5b8a27a6b0e2fa46c93672e50f0e"
 metafile = true
