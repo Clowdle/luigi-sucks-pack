@@ -2,8 +2,8 @@
 
 Newest version first. Your launcher downloads updates on its own when you start the game.
 
-## 3.3.0 (in testing, not released yet)
-Brings the pack closer to Aero SMP Two. It adds 69 mods, mostly at the exact versions Aero uses, plus Aero's configs for them.
+## 3.3.0 (Dec 3, 2026)
+Brings the pack closer to Aero SMP Two. It adds 69 mods, mostly at the exact versions Aero uses, plus Aero's configs for them and Aero's client settings (3D snowballs, Create-style Jade tooltips, the new Accessories screen, borderless fullscreen, no Sodium Extra toasts).
 
 **Create add-ons**
 - Create: Avionics — ComputerCraft for Aeronautics (Reforged), replacing the old Create: Avionics
