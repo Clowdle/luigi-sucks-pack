@@ -3238,11 +3238,6 @@ file = "config/toastcontrol-client.toml"
 hash = "633a90a36cf0947b199e9a6737c19982d8130820a18b69aa0d16240b584ec001"
 
 [[files]]
-file = "mods/aeroengine-fuel-compat.pw.toml"
-hash = "a910183058aa36d0bfd4d99a9d79248f28ac4d4da2e250c0c987bdc32e0ea2b2"
-metafile = true
-
-[[files]]
 file = "mods/alltheleaks.pw.toml"
 hash = "1d5b7d19873d0d29be9acf6ce4c76289bb6aca2d07c3c5d34ee602d6819db4b2"
 metafile = true
