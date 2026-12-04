@@ -1,18 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "CHANGELOG.md"
-hash = "aa44b98cf07027df99a03272f6e2715451dcb67e5bc3f57a95eb3fca8f4f836e"
-
-[[files]]
-file = "CLAUDE.md"
-hash = "b6fb1658e04d1e44722084f07522eedba6e6fae50b84d3b7f089fe1361a17d5f"
-
-[[files]]
-file = "README.md"
-hash = "a859939712223e2796fdc9f35e1425e65492f2323ae2c451149310b92cf77c6a"
-
-[[files]]
 file = "config/DistantHorizons.toml"
 hash = "ec5e331af418a367006edeeaae86c9c572f5d0f6902e54c5f6b0452e68427511"
 preserve = true
