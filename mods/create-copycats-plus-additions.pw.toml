@@ -1,0 +1,12 @@
+name = "Create: Copycats Plus Additions"
+filename = "copycats-plus-additions-1.5.0-neo.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9008/763/copycats-plus-additions-1.5.0-neo.jar"
+hash-format = "sha1"
+hash = "019c07e8eeeca4a6fbc634ad16d941f0582a18aa"
+
+[update.curseforge]
+file-id = 9008763
+project-id = 1642117

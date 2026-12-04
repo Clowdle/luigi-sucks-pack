@@ -1,0 +1,12 @@
+name = "Create: Smart Diesel Generator Addon"
+filename = "create_smart_diesel_generator-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8460/779/create_smart_diesel_generator-1.21.1.jar"
+hash-format = "sha1"
+hash = "55e440e62ec5cd99fa629e17368285c4188b369d"
+
+[update.curseforge]
+file-id = 8460779
+project-id = 1614257

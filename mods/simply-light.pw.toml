@@ -1,0 +1,12 @@
+name = "Simply Light"
+filename = "simplylight-1.5.3+1.21.1-b4.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6219/29/simplylight-1.5.3%2B1.21.1-b4.jar"
+hash-format = "sha1"
+hash = "d85bfed3824cb66d258acf11c73edaf11d583223"
+
+[update.curseforge]
+file-id = 6219029
+project-id = 300331

@@ -1,0 +1,12 @@
+name = "Saddle Crafting Backport"
+filename = "saddle-crafting-backport-v1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8645/832/saddle-crafting-backport-v1.0.1.jar"
+hash-format = "sha1"
+hash = "62029b4c350340ed0afc7a56442242c63ea1f4c5"
+
+[update.curseforge]
+file-id = 8645832
+project-id = 1265135

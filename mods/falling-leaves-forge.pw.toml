@@ -1,0 +1,12 @@
+name = "Falling Leaves (NeoForge/Forge)"
+filename = "fallingleaves-1.21.1-2.6.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9225/531/fallingleaves-1.21.1-2.6.0.jar"
+hash-format = "sha1"
+hash = "c1ae4a2ca27be388d4c2fc75eff208059eaf4cc9"
+
+[update.curseforge]
+file-id = 9225531
+project-id = 463155

@@ -1,0 +1,12 @@
+name = "Create More: Pipe Bombs in Packages"
+filename = "cmpackagepipebomb-neoforge-2.1.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7738/452/cmpackagepipebomb-neoforge-2.1.0.jar"
+hash-format = "sha1"
+hash = "4976a5844160d5e6484f01fdaa3068e5dac40d67"
+
+[update.curseforge]
+file-id = 7738452
+project-id = 1304635

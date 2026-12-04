@@ -1,0 +1,12 @@
+name = "AeroEngine fuel compat"
+filename = "aeroengine_fuel_compat-0.0.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8559/152/aeroengine_fuel_compat-0.0.2.jar"
+hash-format = "sha1"
+hash = "189b867b1e438b15fd6c061e0285b51423648fbe"
+
+[update.curseforge]
+file-id = 8559152
+project-id = 1602011

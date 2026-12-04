@@ -1,0 +1,12 @@
+name = "Quick Skin"
+filename = "Quick-Skin-NeoForge-1.21.1-4.0.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9389/709/Quick-Skin-NeoForge-1.21.1-4.0.0.jar"
+hash-format = "sha1"
+hash = "9bbfdc5802df4784d4ac0645ffbc890ab7d4a0f9"
+
+[update.curseforge]
+file-id = 9389709
+project-id = 1323980

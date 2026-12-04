@@ -1,0 +1,12 @@
+name = "Starter Structure"
+filename = "starterstructure-1.21.1-5.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9281/33/starterstructure-1.21.1-5.0.jar"
+hash-format = "sha1"
+hash = "822c8940bfa68aa7bde7749f71c2e4c5ccbb87d1"
+
+[update.curseforge]
+file-id = 9281033
+project-id = 746391

@@ -1,0 +1,12 @@
+name = "AxiomTool"
+filename = "Axiom-6.0.5-for-MC1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8798/498/Axiom-6.0.5-for-MC1.21.1.jar"
+hash-format = "sha1"
+hash = "589dc29b3f03530f9404b2ab5c501c56dc5b02f1"
+
+[update.curseforge]
+file-id = 8798498
+project-id = 911202

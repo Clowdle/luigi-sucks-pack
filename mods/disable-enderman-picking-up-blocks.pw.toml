@@ -1,0 +1,12 @@
+name = "Disable enderman picking up blocks"
+filename = "depub.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6812/925/depub.jar"
+hash-format = "sha1"
+hash = "cb034b5ab45fb49add45f93e6ce6a9c94661de73"
+
+[update.curseforge]
+file-id = 6812925
+project-id = 736935

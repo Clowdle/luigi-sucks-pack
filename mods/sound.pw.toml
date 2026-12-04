@@ -1,0 +1,12 @@
+name = "Sounds"
+filename = "sounds-2.4.22+lts+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7325/254/sounds-2.4.22%2Blts%2B1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "cbfa42a31515e1bac4bafcdd974fbba29b7d106a"
+
+[update.curseforge]
+file-id = 7325254
+project-id = 925889

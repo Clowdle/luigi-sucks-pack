@@ -1,0 +1,12 @@
+name = "Better Compatibility Checker"
+filename = "better-compatability-checker-neoforge-21.1.8.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7404/415/better-compatability-checker-neoforge-21.1.8.jar"
+hash-format = "sha1"
+hash = "186ba3fbacacb0ce93b9c5a5ddca28799c1577cb"
+
+[update.curseforge]
+file-id = 7404415
+project-id = 551894

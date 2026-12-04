@@ -1,0 +1,12 @@
+name = "JEIOres"
+filename = "JEI Ores-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8581/545/JEI%20Ores-1.21.1-1.0.0.jar"
+hash-format = "sha1"
+hash = "6dc68da22265851f3c5e9e5fefb6e4288550ec08"
+
+[update.curseforge]
+file-id = 8581545
+project-id = 1425991

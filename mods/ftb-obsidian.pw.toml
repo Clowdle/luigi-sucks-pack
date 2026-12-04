@@ -1,0 +1,12 @@
+name = "FTB Obsidian"
+filename = "ftb-obsidian-21.1.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9331/793/ftb-obsidian-21.1.1.jar"
+hash-format = "sha1"
+hash = "0474ada1b420e4659c1e34c3d59e0ac54da11aee"
+
+[update.curseforge]
+file-id = 9331793
+project-id = 1448262

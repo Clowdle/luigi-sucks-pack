@@ -1,0 +1,12 @@
+name = "Biome Spawn Point"
+filename = "biomespawnpoint-1.21.1-3.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9172/506/biomespawnpoint-1.21.1-3.0.jar"
+hash-format = "sha1"
+hash = "754a772f4e153949996cb46e93b119a152382d49"
+
+[update.curseforge]
+file-id = 9172506
+project-id = 695238

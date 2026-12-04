@@ -1,0 +1,12 @@
+name = "Default World Type [Forge]"
+filename = "DefaultWorldType-1.21-5.0.4.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6821/633/DefaultWorldType-1.21-5.0.4.jar"
+hash-format = "sha1"
+hash = "ee1a6664e67858b64f1e95ebbfcd6fa1e3111069"
+
+[update.curseforge]
+file-id = 6821633
+project-id = 373014

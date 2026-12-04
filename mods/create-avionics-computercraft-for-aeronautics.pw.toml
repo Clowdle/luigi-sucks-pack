@@ -1,0 +1,12 @@
+name = "Create: Avionics — ComputerCraft for Aeronautics - Reforged"
+filename = "create_avionics-neoforge-1.0.0-By-NoxCrafted.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8776/543/create_avionics-neoforge-1.0.0-By-NoxCrafted.jar"
+hash-format = "sha1"
+hash = "4f16c35efbb3e748250a7057c6fddf5e27a82f0d"
+
+[update.curseforge]
+file-id = 8776543
+project-id = 1671150
