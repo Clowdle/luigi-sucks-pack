@@ -3062,10 +3062,6 @@ file = "config/connectivity.json"
 hash = "cb20491983041d580526140e579cc7e04c390e07a4e6d907af9f853c6b80dee8"
 
 [[files]]
-file = "config/copycatplusadditions-server.toml"
-hash = "45f213d142aecf5e47424b621b4f96f9928e50f9bf6ab41716546e3122e3ec10"
-
-[[files]]
 file = "config/createjeicompat-client.toml"
 hash = "58c7f3c2b28e70f2e9167ced3f60edf8d6f016647e463774bc5bb090d79ac062"
 
@@ -3152,10 +3148,6 @@ hash = "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be"
 [[files]]
 file = "config/lmft.json"
 hash = "7564aee7b7bf3477b71532d3fda3223c5455182d6b516850887184c4412e8c3d"
-
-[[files]]
-file = "config/midgard-common.toml"
-hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
 
 [[files]]
 file = "config/numismatics-client.toml"
@@ -3346,11 +3338,6 @@ hash = "2e0f96ef8c35dd09d87fce88bc0e134d8ebaffcaf36e794af81257efbe7ae5b6"
 metafile = true
 
 [[files]]
-file = "mods/create-copycats-plus-additions.pw.toml"
-hash = "a797737066066724ab64de54423399a0b8d2c6c728386ab59a02497fccd60908"
-metafile = true
-
-[[files]]
 file = "mods/create-more-pipe-bombs-in-packages.pw.toml"
 hash = "cbe8fccd6c9a735edb2d7eb6dc9acf03ba56a878e45f65813923e149236dbf5f"
 metafile = true
@@ -3501,11 +3488,6 @@ hash = "eb6c3b59a1b898118b8e38e442b327f25f0c20a2fb3e47a92d188a70d75fca5c"
 metafile = true
 
 [[files]]
-file = "mods/midgardd.pw.toml"
-hash = "9d0ac98fc7b0fad4cf878a817b131e0127eec5a5db21a99ac540c3dfb6e44a22"
-metafile = true
-
-[[files]]
 file = "mods/mru.pw.toml"
 hash = "662fde654b7f36d972597acd7ddd5f5d98e25519d17ad69246ce11a34d941560"
 metafile = true
@@ -3558,11 +3540,6 @@ metafile = true
 [[files]]
 file = "mods/sable-cleanup.pw.toml"
 hash = "3ffc84ded619c82c50ebb98fb3a76b2c5aca57c8fe2455f33c4b70685af78bed"
-metafile = true
-
-[[files]]
-file = "mods/sable-ragdolls-cosmetic-armor-reworked-forked.pw.toml"
-hash = "56cc92232dfcd50a7bb0957577f419df2703407da635ca07a9053b1318d159b4"
 metafile = true
 
 [[files]]
