@@ -2,6 +2,9 @@
 
 Newest version first. Your launcher downloads updates on its own when you start the game.
 
+## 3.3.1 (in testing)
+- New: Armor HUD, a mod Hunter made for the pack. Your helmet and chestplate show left of the hotbar and your leggings and boots on the right, each with the normal durability bar so you can see when something is about to break.
+
 ## 3.3.0 (Dec 3, 2026)
 Brings the pack closer to Aero SMP Two. It adds 69 mods, mostly at the exact versions Aero uses, plus Aero's configs for them and Aero's client settings (3D snowballs, Create-style Jade tooltips, the new Accessories screen, borderless fullscreen, no Sodium Extra toasts).
 
