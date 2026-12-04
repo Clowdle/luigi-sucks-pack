@@ -3586,3 +3586,23 @@ metafile = true
 file = "mods/treeplacer.pw.toml"
 hash = "1a98c02b5c57dcbcda6d3e741be6eefd02db8013b2c134613b72adcf744dc472"
 metafile = true
+
+[[files]]
+file = "config/accessories.json5"
+hash = "9ca14293603e6665aaa4605ec208e63f5ea139340495f8e793aa04cad8417df8"
+
+[[files]]
+file = "config/amendments-client.toml"
+hash = "405381551b0c55823c3db3fe7517c1feeb09f19e640618fd8e1a29d5e456235c"
+
+[[files]]
+file = "config/cwb.json"
+hash = "59df651d6ab8a40b5bd3311a1a588429148ed13926b5f8e0ea3e5e8b437ff983"
+
+[[files]]
+file = "config/jade/jade.json"
+hash = "5ecbd956ac9c345f4aef1ab808ff58943ef2e747b6b8343a914c173409c1ff36"
+
+[[files]]
+file = "config/sodium-extra-options.json"
+hash = "589fcc16e8bd4d7407245f9054706e6e5926ad163435e28011c0f5e99b598a90"
