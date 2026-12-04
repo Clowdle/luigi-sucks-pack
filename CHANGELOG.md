@@ -2,6 +2,37 @@
 
 Newest version first. Your launcher downloads updates on its own when you start the game.
 
+## 3.3.0 (in testing, not released yet)
+Brings the pack closer to Aero SMP Two. It adds 69 mods, mostly at the exact versions Aero uses, plus Aero's configs for them.
+
+**Create add-ons**
+- Create: Avionics — ComputerCraft for Aeronautics (Reforged), replacing the old Create: Avionics
+- Create Nuclear, Numismatics, Ultimate Factory, Smart Diesel Generator Addon, Offroad: Narrow Roads, More: Pipe Bombs in Packages, Create: Chipped, Blueprinted, Sophisticated Backpacks Compat, CC Create: Material Checklist Peripheral, Create JEI Compat, Create Better FPS
+
+**Building and decoration**
+- Chipped Express, Chisel Chipped Integration, Connected Glass, ConnectedTexturesMod, Fusion, KleeSlabs, Immersive Paintings, Simply Light, AxiomTool
+
+**World generation and structures**
+- Structurify, Structure Essentials, Structure Generation Improver, Improved Village Placement, Starter Structure, Biome Spawn Point, Default World Type
+
+**Gameplay**
+- Easy Villagers
+- Bad Wither No Cookie, Disable Enderman Picking Up Blocks, Saddle Crafting Backport, Cosmetic Armor Reworked, Quick Skin
+
+**Interface and visuals**
+- Better Advancements, Toast Control, Durability Tooltip, Just Enough Effect Descriptions, JEI Ores, Recipe Essentials, Ok Zoomer, Client Crafting, Hide Experimental Warning, Reese's Sodium Options, Falling Leaves, OptiLeaves, Entity Texture Features, Entity Model Features, Sounds, Colorwheel Patcher
+
+**Performance and fixes**
+- Lithium, AllTheLeaks, Fix GPU Memory Leak, Packet Fixer, Connectivity, Sable CleanUp, Load My F***ing Tags, Almost Unified, Better Compatibility Checker, FTB Backups 3
+- Leaky: dropped item piles of 300 or more are removed after 30 seconds, and piles of 1000 or more right away
+
+**Other**
+- Let it Walk!, Lever drugster, FTB Obsidian, Redirected, Treeplacer
+- Libraries: Cupboard, MRU, Placebo
+
+**Removed**
+- Create: Avionics (replaced by the Reforged version above)
+
 ## 3.2.4 (Dec 3, 2026)
 - Added Aero's Create Style resource packs: the Create-style interface plus the Sophisticated Storage and Sophisticated Backpacks looks.
 
