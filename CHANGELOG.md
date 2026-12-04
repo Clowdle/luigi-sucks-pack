@@ -2,6 +2,10 @@
 
 Newest version first. Your launcher downloads updates on its own when you start the game.
 
+## 3.3.1 (Dec 4, 2026)
+- Fixed the stutter when walking. Sound Physics Remastered (the echo and muffling effects) was overloading the sound system, so the game felt like 20 fps even when the counter said 200+. It's removed.
+- This may also bring back Create machine sounds (presses, mixers) that had gone quiet.
+
 ## 3.3.0 (Dec 3, 2026)
 Brings the pack closer to Aero SMP Two. It adds 69 mods, mostly at the exact versions Aero uses, plus Aero's configs for them and Aero's client settings (3D snowballs, Create-style Jade tooltips, the new Accessories screen, borderless fullscreen, no Sodium Extra toasts).
 
